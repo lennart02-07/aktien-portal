@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T20:40:07+00:00",
+ "stand": "2026-11-28T20:58:02+00:00",
  "welt": {
   "score": -1.0,
   "gruende": [
@@ -524,11 +524,11 @@
    "lage": {
     "themen": [
      {
-      "name": "Produkte & Technik",
-      "n": 6,
+      "name": "Management",
+      "n": 4,
       "wert": 1.0,
-      "titel": "Nvidia surge: What investors should do with the stock and the AI trade now - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uZWtBWk05Z2I0ZmRRLTdjRDYyTHJURXdFWTlSOHZ6aDR2R2xDeDk1S2xOUGJmYXdFbDg2dG5oVDJYN1h1VjhncmZIY0xWZGxhMlFlNms1TGFsRlQ0Z0pHZm5hSjFESnAzaXBRcDc2ZHlnVVJWRFJwNi1IY9IBgAFBVV95cUxNd19EVE9ZXzlHUDZUc3hSX1I5SnVEODhhT0Noa29RTHBhV0l2RnlheXhCRWdqRW5BbTc0SGxLblYwZTBfQVVub1d4eGdaWjZKM1BhRlUwTk43RnFpUWdEWTU5VzM2d1J0ODdHeGRGdlkyMW8xYlNJbG5MWUZRU003aA?oc=5"
+      "titel": "Tech stocks see monster rally after Jensen Huang returns as Nvidia CEO - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJVmhYR3dCSjgwTWZWTGJGUGE1S0NKbkxQUDhzODNkU2lSRFU3dk5LeENVUjI0RS0zYnJ6LWFCMFZZaEpUWmdzSUFwQzRzOFM4VWNpSU9JTHo2c3o5U3NXcUpkNEdoSFdtbkdoatIBckFVX3lxTE9TTG1paDhMMG81cTlpOHdVOVRUMmVhTnRMOXR2MFd3ZHBvY3BTX1d6NVBZOVV4cDdVQ1dfRUs5YW95cmpieTdNZzlkWmFqUVNUR05EOGQ0SEk5a1RMZDdBaU1VdGlkdXN1cXFCM2RwN1d4QQ?oc=5"
      },
      {
       "name": "Kursbewegung",
@@ -538,18 +538,18 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52aUdsdjBXTkFjSkg1UVpmamJ6cXNsRWxPSGRGZXNMOFNuRWFHZEdudVdnQ2pRS0xKbFJvRUJmYldqSEl6UzFseHJWZzdENkNrbEdXd05yWEpyU3NOQjM3TVNjZUcyYVlKZ0RGTFlPVWF2T2hvX0tUVdIBfkFVX3lxTE9jTGJUVzdZamlIUjdnZlVNYkVhaDJ4MzY5MmpTZUpGMl9GRjZDSTNGR2FGenRsN0djalZxbjlrWUNCUXFOME9HdHdVTzdPTE9KT28wei1iTXl3bUxLSTZKRm1VWGhXVlhFQUpRMTV4ak9tUUtGdXZ6b29YNWhCQQ?oc=5"
      },
      {
-      "name": "Management",
-      "n": 4,
-      "wert": 0.0,
-      "titel": "Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 31% - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9McnlkOWZjTEROTXNrdGgtS19oWmNzcTFQSFBwUUdmbzBkOVFYQWY4R2JSdloweTM0V0F1a1gyZExpV2ktdC0zcTExdGxlbVgzaFRGTFR0cjViMTZkeTdyQzMtQ0JYMmJPQUNReNIBckFVX3lxTE00WXNRTHAtbXVYeEpKUVFhaExjRzNtSVg4VWphUk04cWIxOUpRY0VQeWNtdHdCT0Y4dXRZc3pqbDRQWkZ0UFk3S3NVRTFXazFOY3pyLWgwcVZFcWFMZUQ0b2Qzd1dDQjZWV0lGd2tvaDhiQQ?oc=5"
-     },
-     {
-      "name": "Recht & Behörden",
+      "name": "Produkte & Technik",
       "n": 2,
       "wert": 0.0,
-      "titel": "Nvidia brought Jensen Huang back. But the investigations aren’t over - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OdXBDM2V4Mm1MN0RIZTZGRG1LdmxuUDNJcHNpamhmZFI5anJLX0JSTmJkbDh4TDdKQXhweUhaeFVHR0V3Ylg0R1FPakp1ZEd4aVlXTEFNOUFwa3VYSHFSaG02dHE0WkVlakxVYlJpRWZvMHpsTmfSAXtBVV95cUxPRlF5Vm1tV0pGTXRYRF9hMVlZZ0phemFNTUZfUTRvaVdTNF82clpMQ1NieGs0MzQ2RGpxdUtHdzhPckhFeTVwNW1PYVlpSlFvMUxJVDB1OFZsNVVVN1ZuQ210SEVWSVJXeW9RVmNxc0NEbk1RdXFGckJXR2M?oc=5"
+      "titel": "Riedls Dax-Radar: Erst KI-Erholung, dann zittern vor der US-Notenbank - WirtschaftsWoche",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOXpzM2NrdmVtM3FNcVJVb0N4WWdTZ3hJeXN1WGMtMEZCUWVXeWwxS3JGcUt0T3BmOXNydmdKbHRKeUJMZ2E5MS1KSEV3Vng2WjNrTHhVa2syd05PY2ppODhNN0JIU19yeTRyVDl0U0pqaEJJMnIzcDFIYzNpNE90ajF5bDBfNlgwUWtHNElhNjlSY3p4YWRlX2pTRjJVSDRPMXJmWkdvaElHZTM5STRqdDMyZnpVLVBhSHc?oc=5"
+     },
+     {
+      "name": "Zahlen & Prognose",
+      "n": 1,
+      "wert": 0.0,
+      "titel": "Jensen Huang: Die Gewinner des Nvidia-Dramas heißen nicht Alibaba oder Tencent - WirtschaftsWoche",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcU1aOTdzRUtDSDc3OE8tX3BjVmZDTjh2cWhDX1RRSlA3TElEcVp3bVNNSGtjZmVPeXQ1TUxFeTQwUXRhbkFhbUhCM0tDQmF0VWlFc0RTNUdOTEdtYm1yX09TbURSRXN3bnBxMm55N2ZrX1NpMlpJRlYtWl9WZU41OTh3Vnd1aXA0VmV6TUNRWHo3ZDBMalZlbk03ZmdpRmtMWHMzOE1UbVNmTk1JX0dJY2VYaDduUDlvcHgyeUhHbVI1QTZzTmhv?oc=5"
      },
      {
       "name": "Aufträge & Deals",
@@ -577,13 +577,13 @@
    "news": [
     {
      "wert": 1.0,
-     "titel": "Nvidia surge: What investors should do with the stock and the AI trade now - CNBC",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uZWtBWk05Z2I0ZmRRLTdjRDYyTHJURXdFWTlSOHZ6aDR2R2xDeDk1S2xOUGJmYXdFbDg2dG5oVDJYN1h1VjhncmZIY0xWZGxhMlFlNms1TGFsRlQ0Z0pHZm5hSjFESnAzaXBRcDc2ZHlnVVJWRFJwNi1IY9IBgAFBVV95cUxNd19EVE9ZXzlHUDZUc3hSX1I5SnVEODhhT0Noa29RTHBhV0l2RnlheXhCRWdqRW5BbTc0SGxLblYwZTBfQVVub1d4eGdaWjZKM1BhRlUwTk43RnFpUWdEWTU5VzM2d1J0ODdHeGRGdlkyMW8xYlNJbG5MWUZRU003aA?oc=5"
+     "titel": "Nvidia shares fall more than 5% as Huang comeback rally cools - CNBC",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52aUdsdjBXTkFjSkg1UVpmamJ6cXNsRWxPSGRGZXNMOFNuRWFHZEdudVdnQ2pRS0xKbFJvRUJmYldqSEl6UzFseHJWZzdENkNrbEdXd05yWEpyU3NOQjM3TVNjZUcyYVlKZ0RGTFlPVWF2T2hvX0tUVdIBfkFVX3lxTE9jTGJUVzdZamlIUjdnZlVNYkVhaDJ4MzY5MmpTZUpGMl9GRjZDSTNGR2FGenRsN0djalZxbjlrWUNCUXFOME9HdHdVTzdPTE9KT28wei1iTXl3bUxLSTZKRm1VWGhXVlhFQUpRMTV4ak9tUUtGdXZ6b29YNWhCQQ?oc=5"
     },
     {
      "wert": 1.0,
-     "titel": "Nvidia shares fall more than 5% as Huang comeback rally cools - CNBC",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52aUdsdjBXTkFjSkg1UVpmamJ6cXNsRWxPSGRGZXNMOFNuRWFHZEdudVdnQ2pRS0xKbFJvRUJmYldqSEl6UzFseHJWZzdENkNrbEdXd05yWEpyU3NOQjM3TVNjZUcyYVlKZ0RGTFlPVWF2T2hvX0tUVdIBfkFVX3lxTE9jTGJUVzdZamlIUjdnZlVNYkVhaDJ4MzY5MmpTZUpGMl9GRjZDSTNGR2FGenRsN0djalZxbjlrWUNCUXFOME9HdHdVTzdPTE9KT28wei1iTXl3bUxLSTZKRm1VWGhXVlhFQUpRMTV4ak9tUUtGdXZ6b29YNWhCQQ?oc=5"
+     "titel": "Tech stocks see monster rally after Jensen Huang returns as Nvidia CEO - CNBC",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJVmhYR3dCSjgwTWZWTGJGUGE1S0NKbkxQUDhzODNkU2lSRFU3dk5LeENVUjI0RS0zYnJ6LWFCMFZZaEpUWmdzSUFwQzRzOFM4VWNpSU9JTHo2c3o5U3NXcUpkNEdoSFdtbkdoatIBckFVX3lxTE9TTG1paDhMMG81cTlpOHdVOVRUMmVhTnRMOXR2MFd3ZHBvY3BTX1d6NVBZOVV4cDdVQ1dfRUs5YW95cmpieTdNZzlkWmFqUVNUR05EOGQ0SEk5a1RMZDdBaU1VdGlkdXN1cXFCM2RwN1d4QQ?oc=5"
     }
    ]
   },
@@ -954,7 +954,7 @@
      },
      {
       "name": "Sonstiges",
-      "n": 12,
+      "n": 13,
       "wert": 1.0,
       "titel": "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles - CNBC",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pMDZqOE8wTzEwZEFVYlNUMHZoNUpQUjFFYllDb0RqY2dPOF9RS01KNWZtUWRlcDBNRHRtQXA0ck10ZXRteGEtcExPVXhOZTUxZ1FBZmdtQk1CR0lISGs0LTUtNV9RUGs0cHAyVWxXNG5Da3dHWFpDdXZLbEZpZ9IBgwFBVV95cUxPRU1sUFhiLWQtejV0aXdXZmRuZ1ZYeHdoMlVCdjFKM1A3b3dGYkFWdnNXM1RpM01fWWZNNkVSTThHY1FVM01oRkM5eW5UMVJVbVhEMmZoSjljOV9rUWhuZ241bW91czdCQXlSOExnUkg2N3Qxa2dtdDJqWTJHWEdaZ3lLVQ?oc=5"
@@ -1083,7 +1083,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Firmen-News: 4 Meldungen, neutral",
+       "text": "Firmen-News: 2 Meldungen, neutral",
        "punkte": 0.0
       }
      ]
@@ -1135,17 +1135,10 @@
     "themen": [
      {
       "name": "Produkte & Technik",
-      "n": 3,
+      "n": 2,
       "wert": 0.0,
-      "titel": "Bitcoin Miners Hammered Again as Price Rout Squeezes Margins - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmk3azVqYnFjM2hqMV95SkptWkNCWGpIaTQ1dmpvM3lXNFlxV3BYZ2VNdHEtanVEVmhvemZjbXJadllhd0txR0RPdk9pQmdNbzBJcWhXekJ0dDRHTXZ4c1c5LUE1U00welAxNU5GbDJSQ1RLYUFoaTVEYllUSU5vc29kTzZ1dldlWHhIVzVzamEwRk5lMXpYbjNpdHBEWWpDdVF4NDZpRmk2RC1LOUZVNA?oc=5"
-     },
-     {
-      "name": "Sonstiges",
-      "n": 1,
-      "wert": 0.0,
-      "titel": "Large cryptocurrencies drop on Sui, Solana declines - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWlWejRmWFRfOEctblVydFJYUGpHeGU1bXJhclllNDVEU191TW55UDMxSUx0M185WFdSLXdKTzhmYTNkZlp2RjBuaGpPSmUwdWVSTXIwblp1RGFOUElaWDEyYXl5VDJWbWEwRl9jRU5DRVZZdDNzUkZlQnh3QmF0VWthdHhLSmNZaEJRN2dXRVp2MTNQaUJXSU1XUHlwM21zMFlpVjl1OWUyc3pteVRj?oc=5"
+      "titel": "Bitcoin-Kurs stürzt ab, Hashrate bleibt stabil: Was die Rate über das Netzwerk aussagt - WirtschaftsWoche",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT2F0U08yYTN1cUYwSm85aGZWdFlzUjJROXJWbDQwOEhjWXBlbXlXQ3hsTVFNT1hrTWJ4SnlhTkEzeGFmVEE3eTJESFhSdkI0VFE1NTVFekRBaXNYSlZRb2pMWTVsOUdzUV9Sb05LLVItR1BtZzBuRDdKUTl3czZNMTFIXzVkcEdQODVCR1BhRE96SGp2clBQTUVyRUc5YzZDZlNiRFkxdEN3N2VHanlkUlBNbmVnY1RuTHVpU3dnQ3JFZlExQWdkS2pXV0J0ODNMamc?oc=5"
      }
     ],
     "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: -0.5%), aus den News kommt kein klarer Impuls.",

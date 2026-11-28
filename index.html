@@ -248,7 +248,8 @@ function uebersicht() {
   const w7 = D.warn.filter(w => Date.now() - new Date(w.zeit) < 7 * 864e5);
   const welt = D.akt.welt?.score;
   $("#app").innerHTML = `
-    <h1>Übersicht</h1><p class="lead">Ampel, Kurse und Warnungen deiner Watchlist auf einen Blick.</p>
+    <div class="row between" style="flex-wrap:wrap;gap:10px;margin-bottom:18px"><div><h1>Übersicht</h1><p class="lead" style="margin:0">Ampel, Kurse und Warnungen deiner Watchlist auf einen Blick.</p></div>
+    <button class="seg" id="kopie" style="border:0;cursor:pointer;padding:8px 12px;font-weight:600;color:var(--accent)" title="Daten für das News-Briefing in die Zwischenablage kopieren">Fürs Briefing kopieren</button></div>
     <div class="kpis">
       <div class="card kpi"><div class="l"><span class="dot" style="background:var(--buy)"></span>Kaufen</div><div class="v">${z("GRÜN")}</div><div class="s">Score ab +25</div></div>
       <div class="card kpi"><div class="l"><span class="dot" style="background:var(--hold)"></span>Halten</div><div class="v">${z("GRAU")}</div><div class="s">dazwischen</div></div>
@@ -265,6 +266,12 @@ function uebersicht() {
         <div class="row between" style="margin-top:6px"><span class="small">Score ${a.score > 0 ? "+" : ""}${fmtNum(a.score, 0)} · ${tendenz(a.lage)}</span>${(a.warnungen || []).length ? `<span class="warnflag">⚠ ${a.warnungen.length} Warnung${a.warnungen.length > 1 ? "en" : ""}</span>` : ""}</div>
       </a>`).join("")}</div>
     <p class="foot">Regelbasierte Einschätzung, keine Anlageberatung. Daten aktualisieren sich mit jedem Lauf der Ampel.</p>`;
+  $("#kopie").onclick = async () => {
+    const txt = JSON.stringify(D.akt);
+    try { await navigator.clipboard.writeText(txt); $("#kopie").textContent = "Kopiert ✓"; }
+    catch (e) { const t = document.createElement("textarea"); t.value = txt; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); $("#kopie").textContent = "Kopiert ✓"; }
+    setTimeout(() => { const b = $("#kopie"); if (b) b.textContent = "Fürs Briefing kopieren"; }, 2500);
+  };
   document.querySelectorAll(".spark").forEach(el => {
     const r = schneiden(reihe(el.dataset.t), "3M");
     const up = r.length > 1 && r[r.length - 1][1] >= r[0][1];
