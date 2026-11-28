@@ -114,6 +114,13 @@ select{font:inherit;color:var(--text);background:var(--surface);border:1px solid
 .heat td.ROT{background:var(--sell-soft);color:var(--sell)}
 .heat td.GRAU{background:var(--hold-soft);color:var(--hold)}
 .legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--sub);font-size:12px;margin-top:10px}
+.tend{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--accent)}
+.tend.fallend{color:var(--sell)}.tend.steigend{color:var(--buy)}
+.lage{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}
+.lage p{margin:4px 0 0;color:var(--sub)}
+.thema{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line);text-decoration:none}
+.thema:first-child{border-top:0}
+@media (max-width:700px){.lage{grid-template-columns:1fr}}
 .empty{color:var(--muted);padding:24px;text-align:center}
 .foot{color:var(--muted);font-size:12px;text-align:center;margin-top:28px}
 @media (max-width:900px){.kpis{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr}}
@@ -138,6 +145,9 @@ const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const TXT = {GRÜN: "Kaufen", GRAU: "Halten", ROT: "Verkaufen"};
 const KURZ = {GRÜN: "K", GRAU: "H", ROT: "V"};
+const PFEIL = {steigend: "↗", fallend: "↘", "seitwärts": "→"};
+const tendenz = l => l ? `<span class="tend ${l.tendenz}">${PFEIL[l.tendenz]} Tendenz ${l.tendenz}</span>` : "";
+const stimm = w => w > .15 ? ["GRÜN", "positiv"] : w < -.15 ? ["ROT", "negativ"] : ["GRAU", "gemischt"];
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const fmtNum = (v, d = 2) => v == null ? "–" : v.toLocaleString("de-DE", {minimumFractionDigits: d, maximumFractionDigits: d});
 const fmtPct = v => v == null ? "–" : (v >= 0 ? "+" : "−") + Math.abs(v * 100).toLocaleString("de-DE", {minimumFractionDigits: 1, maximumFractionDigits: 1}) + " %";
@@ -252,7 +262,7 @@ function uebersicht() {
         <div class="row between" style="margin-top:8px"><span class="price">${fmtNum(a.kurs)} ${esc(a.waehrung)}</span><span class="chg ${a.tag >= 0 ? "up" : "down"}">${fmtPct(a.tag)}</span></div>
         <div class="spark" data-t="${esc(a.ticker)}"></div>
         ${scorebar(a.score)}
-        <div class="row between" style="margin-top:6px"><span class="small">Score ${a.score > 0 ? "+" : ""}${fmtNum(a.score, 0)}</span>${(a.warnungen || []).length ? `<span class="warnflag">⚠ ${a.warnungen.length} Warnung${a.warnungen.length > 1 ? "en" : ""}</span>` : ""}</div>
+        <div class="row between" style="margin-top:6px"><span class="small">Score ${a.score > 0 ? "+" : ""}${fmtNum(a.score, 0)} · ${tendenz(a.lage)}</span>${(a.warnungen || []).length ? `<span class="warnflag">⚠ ${a.warnungen.length} Warnung${a.warnungen.length > 1 ? "en" : ""}</span>` : ""}</div>
       </a>`).join("")}</div>
     <p class="foot">Regelbasierte Einschätzung, keine Anlageberatung. Daten aktualisieren sich mit jedem Lauf der Ampel.</p>`;
   document.querySelectorAll(".spark").forEach(el => {
@@ -274,7 +284,18 @@ function aktie(t) {
         <div class="row"><span class="price">${fmtNum(a.kurs)} ${esc(a.waehrung)}</span><span class="chg ${a.tag >= 0 ? "up" : "down"}">${fmtPct(a.tag)} heute</span></div></div>
       <div style="text-align:right"><span class="pill ${a.signal}" style="font-size:14px;padding:4px 12px">${TXT[a.signal]}</span><div class="small" style="margin-top:4px">Score ${a.score > 0 ? "+" : ""}${fmtNum(a.score, 1)} · Datenabdeckung ${Math.round((a.abdeckung || 0) * 100)} %</div></div>
     </div>
-    <div class="card pad" style="margin-top:14px">
+    ${a.lage ? `<div class="card pad" style="margin-top:14px">
+      <div class="row between" style="flex-wrap:wrap;gap:8px"><h2>Lagebild</h2>${tendenz(a.lage)}<span class="small">Zuversicht ${esc(a.lage.sicherheit)} · Blick auf die nächsten Wochen</span></div>
+      <div class="lage">
+        <div><b>Einordnung</b><p>${esc(a.lage.einordnung)}</p>
+          <div style="margin-top:12px"><b>Warum diese Tendenz?</b>${(a.lage.gruende || []).map(g => `<p>• ${esc(g)}</p>`).join("") || "<p>keine klaren Signale</p>"}</div></div>
+        <div><b>Themen in den News</b> <span class="small">${a.lage.news_pos} positiv · ${a.lage.news_neg} negativ</span>
+          <div style="margin-top:4px">${(a.lage.themen || []).map(t => { const [c, w] = stimm(t.wert);
+            return `<a class="thema" href="${esc(t.link)}" target="_blank" rel="noopener"><span><b style="font-weight:600">${esc(t.name)}</b> <span class="small">${t.n} Meldung${t.n > 1 ? "en" : ""}</span><br><span class="small">${esc(t.titel)}</span></span><span class="pill ${c}">${w}</span></a>`; }).join("") || '<p class="small">keine Meldungen</p>'}</div></div>
+      </div>
+      <div class="small" style="margin-top:10px">Regelbasierte Tendenz aus Trend, Momentum, Score-Verlauf und Nachrichten, keine Garantie und keine Anlageberatung.</div>
+    </div>` : ""}
+    <div class="card pad" style="margin-top:12px">
       <div class="row between"><h2>Kursverlauf</h2><div class="seg" id="rg">${Object.keys(tage).map(k => `<button class="${k === range ? "on" : ""}" data-r="${k}">${k}</button>`).join("")}</div></div>
       <div class="chart" id="kchart"></div>
     </div>
