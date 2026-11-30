@@ -122,11 +122,19 @@ select{font:inherit;color:var(--text);background:var(--surface);border:1px solid
 .thema:first-child{border-top:0}
 @media (max-width:700px){.lage{grid-template-columns:1fr}}
 .empty{color:var(--muted);padding:24px;text-align:center}
+.lock{max-width:420px;margin:40px auto;text-align:center}
+.lock input[type=password]{width:100%;padding:10px 12px;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);color:var(--text);font:inherit;margin:14px 0 10px}
+.btn{border:0;border-radius:8px;background:var(--accent);color:#fff;padding:9px 16px;font-weight:600;cursor:pointer}
+.ptab{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.ptab th{text-align:left;color:var(--muted);font-weight:500;font-size:12px;padding:6px 8px;border-bottom:1px solid var(--line)}
+.ptab td{padding:10px 8px;border-bottom:1px solid var(--line)}
+.ptab .r{text-align:right}
+@media (max-width:600px){.ptab .opt{display:none}}
 .foot{color:var(--muted);font-size:12px;text-align:center;margin-top:28px}
 @media (max-width:900px){.kpis{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr}}
 @media (max-width:600px){
   .kpis{grid-template-columns:repeat(2,1fr)}.stand{display:none}.bar{gap:8px}.logo span{display:none}
-  .tabs a{padding:6px 9px}.fak{grid-template-columns:110px 1fr 40px}.chart{height:220px}
+  .tabs a{padding:6px 7px;font-size:13px}.icon-btn{margin-left:auto}.fak{grid-template-columns:110px 1fr 40px}.chart{height:220px}
 }
 </style>
 </head>
@@ -134,7 +142,7 @@ select{font:inherit;color:var(--text);background:var(--surface);border:1px solid
 <header><div class="wrap bar">
   <a class="logo" href="#/"><i><svg width="18" height="18" viewBox="0 0 32 32"><path d="M5 22l7-7 5 5 10-11" stroke="white" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Aktien-Portal</span></a>
   <nav class="tabs" id="tabs">
-    <a href="#/" data-t="">Übersicht</a><a href="#/verlauf" data-t="verlauf">Verlauf</a><a href="#/warnungen" data-t="warnungen">Warnungen</a>
+    <a href="#/" data-t="">Übersicht</a><a href="#/depot" data-t="depot">Depot</a><a href="#/verlauf" data-t="verlauf">Verlauf</a><a href="#/warnungen" data-t="warnungen">Warnungen</a>
   </nav>
   <span class="stand" id="stand"></span>
   <button class="icon-btn" id="theme" title="Hell/Dunkel"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
@@ -166,9 +174,10 @@ $("#theme").onclick = () => {
 
 async function laden() {
   const get = async (f, leer) => { try { const r = await fetch("daten/" + f + "?v=" + Date.now()); return r.ok ? await r.json() : leer; } catch (e) { return leer; } };
-  const [akt, kurse, hist, warn] = await Promise.all([get("aktuell.json", null), get("kurse.json", {}), get("historie.json", {}), get("warnungen.json", [])]);
+  const [akt, kurse, hist, warn, denc, dkey] = await Promise.all([get("aktuell.json", null), get("kurse.json", {}), get("historie.json", {}), get("warnungen.json", []), get("depot.enc.json", null), get("depot-schluessel.json", null)]);
   if (!akt) { $("#app").innerHTML = '<div class="empty">Noch keine Daten vorhanden.</div>'; return; }
-  D = {akt, kurse, hist, warn};
+  D = {akt, kurse, hist, warn, denc, dkey};
+  await depotAuto();
   $("#stand").textContent = "Stand " + fmtDT(akt.stand) + " Uhr";
   render();
 }
@@ -362,6 +371,94 @@ function verlauf() {
       return `<a href="#/aktie/${encodeURIComponent(a.ticker)}"><div class="fak" style="border:0;padding:0"><span class="t">${esc(a.name)}</span><div class="fbar"><i></i><b style="${(p ?? 0) >= 0 ? "left:50%" : "right:50%"};width:${w}%;background:${(p ?? 0) >= 0 ? "var(--buy)" : "var(--sell)"}"></b></div><span class="num ${(p ?? 0) >= 0 ? "up" : "down"}">${p == null ? "–" : fmtPct(p).replace(" %", "%")}</span></div></a>`; }).join("")}</div></div>`;
 }
 
+// ===== Depot (verschlüsselt) =====
+// Daten sind mit dem öffentlichen Schlüssel verschlüsselt; der private Schlüssel liegt
+// passwortgeschützt (PBKDF2 + AES-GCM) in depot-schluessel.json. Entschlüsselt wird nur hier im Browser.
+let DEP = null, depFehler = "";
+const ub64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function depotEntschluesseln(pw) {
+  const k = D.dkey.priv, sub = crypto.subtle;
+  const base = await sub.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
+  const wk = await sub.deriveKey({name: "PBKDF2", salt: ub64(k.salt), iterations: k.iter, hash: "SHA-256"}, base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pkcs8 = await sub.decrypt({name: "AES-GCM", iv: ub64(k.iv)}, wk, ub64(k.data));
+  const priv = await sub.importKey("pkcs8", pkcs8, {name: "ECDH", namedCurve: "P-256"}, false, ["deriveBits"]);
+  const epk = await sub.importKey("raw", ub64(D.denc.epk), {name: "ECDH", namedCurve: "P-256"}, false, []);
+  const bits = await sub.deriveBits({name: "ECDH", public: epk}, priv, 256);
+  const hk = await sub.importKey("raw", bits, "HKDF", false, ["deriveKey"]);
+  const key = await sub.deriveKey({name: "HKDF", hash: "SHA-256", salt: new Uint8Array(0), info: new TextEncoder().encode("aktien-portal-depot-v1")}, hk, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await sub.decrypt({name: "AES-GCM", iv: ub64(D.denc.iv)}, key, ub64(D.denc.data));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+async function depotAuto() {
+  let pw = null; try { pw = localStorage.getItem("depotpw"); } catch (e) {}
+  if (pw && D.denc && D.dkey) try { DEP = await depotEntschluesseln(pw); } catch (e) { try { localStorage.removeItem("depotpw"); } catch (e2) {} }
+}
+// Feldnamen tolerant lesen (Scalable MCP = camelCase, CLI = snake_case)
+const feld = (o, ...n) => { for (const k of n) { const v = k.split(".").reduce((x, y) => x?.[y], o); if (v != null) return v; } return null; };
+const eur = v => v == null ? "–" : v.toLocaleString("de-DE", {style: "currency", currency: "EUR"});
+const gvKlasse = v => v == null ? "" : v >= 0 ? "up" : "down";
+const gvTxt = v => v == null ? "–" : (v >= 0 ? "+" : "−") + eur(Math.abs(v));
+function depotNorm(r) {
+  const ov = r.overview || {}, ca = r.cash || {};
+  const perf = Object.fromEntries((ov.performance || []).map(p => [p.timeframe, feld(p, "simpleAbsoluteReturn", "simple_absolute_return")]));
+  const roh = feld(r.holdings, "holdings", "items") || (Array.isArray(r.holdings) ? r.holdings : []);
+  const pos = roh.map(h => {
+    const stueck = feld(h, "quantity", "position.quantity", "shares");
+    const wert = feld(h, "marketValue", "market_value", "position.marketValue", "valuation.value", "value");
+    const einst = feld(h, "fifoPrice", "fifo_price", "averagePrice", "average_price", "buyPrice");
+    const kurs = feld(h, "price", "lastPrice", "last_price", "quote.price") ?? (wert != null && stueck ? wert / stueck : null);
+    const kosten = einst != null && stueck != null ? einst * stueck : null;
+    const gv = wert != null && kosten != null ? wert - kosten : null;
+    return {name: feld(h, "name", "security.name", "instrumentName") || feld(h, "isin", "security.isin") || "?",
+      isin: feld(h, "isin", "security.isin"), ticker: feld(h, "ticker", "symbol", "security.ticker"),
+      stueck, kurs, einst, wert, gv, gvp: gv != null && kosten ? gv / kosten : null};
+  });
+  return {stand: feld(ov, "timestamps.valuationTimestampUtc", "timestamps.valuation_timestamp_utc") || r.stand,
+    gesamt: feld(ov, "valuation.total", "total_valuation", "valuation"), wp: feld(ov, "valuation.securities"),
+    cash: feld(ca, "cash.cashBalance", "cash_balance", "cashBalance"), kaufkraft: feld(ca, "cash.buyingPower", "buying_power", "buyingPower"),
+    perf, pos};
+}
+function ampelFuer(p) {
+  const n = s => String(s || "").toLowerCase();
+  return D.akt.aktien.find(a => (p.ticker && n(a.ticker).split(".")[0] === n(p.ticker).split(".")[0]) || (p.isin && a.isin === p.isin) || n(p.name).includes(n(a.name)));
+}
+function depot() {
+  if (!D.denc || !D.dkey) { $("#app").innerHTML = '<div class="empty">Noch keine Depotdaten vorhanden.</div>'; return; }
+  if (!DEP) {
+    $("#app").innerHTML = `<div class="card pad lock"><h1>🔒 Depot</h1><p class="lead" style="margin:0">Die Depotdaten sind verschlüsselt. Mit deinem Passwort werden sie nur hier im Browser entschlüsselt.</p>
+      <form id="df"><input type="password" id="dpw" placeholder="Passwort" autocomplete="current-password" autofocus>
+      <label class="small" style="display:flex;gap:6px;justify-content:center;align-items:center;margin-bottom:12px"><input type="checkbox" id="dm" checked> auf diesem Gerät merken</label>
+      <button class="btn" type="submit">Entsperren</button><div class="small down" style="margin-top:10px">${esc(depFehler)}</div></form></div>`;
+    $("#df").onsubmit = async e => {
+      e.preventDefault(); const pw = $("#dpw").value.trim();
+      try { DEP = await depotEntschluesseln(pw); depFehler = ""; if ($("#dm").checked) try { localStorage.setItem("depotpw", pw); } catch (e2) {} }
+      catch (err) { depFehler = "Passwort falsch."; }
+      depot();
+    };
+    return;
+  }
+  const d = depotNorm(DEP), P = d.perf;
+  const zeilen = d.pos.slice().sort((a, b) => (b.wert ?? 0) - (a.wert ?? 0)).map(p => { const a = ampelFuer(p); return `<tr>
+    <td><div class="t" style="font-weight:600">${a ? `<a href="#/aktie/${encodeURIComponent(a.ticker)}">${esc(p.name)}</a>` : esc(p.name)}</div><div class="small">${fmtNum(p.stueck, p.stueck % 1 ? 3 : 0)} Stk.${p.isin ? " · " + esc(p.isin) : ""}</div></td>
+    <td class="r opt">${eur(p.einst)}</td><td class="r opt">${eur(p.kurs)}</td><td class="r" style="font-weight:600">${eur(p.wert)}</td>
+    <td class="r ${gvKlasse(p.gv)}">${gvTxt(p.gv)}<div class="small ${gvKlasse(p.gvp)}">${fmtPct(p.gvp)}</div></td>
+    <td class="r">${a ? `<span class="pill ${a.signal}">${TXT[a.signal]}</span>` : '<span class="small">–</span>'}</td></tr>`; }).join("");
+  $("#app").innerHTML = `
+    <div class="row between" style="flex-wrap:wrap;gap:10px;margin-bottom:18px"><div><h1>Depot</h1><p class="lead" style="margin:0">Scalable Capital · Stand ${d.stand ? fmtDT(d.stand) + " Uhr" : "–"}</p></div>
+      <button class="seg" id="dlock" style="border:0;cursor:pointer;padding:8px 12px;font-weight:600;color:var(--accent)">Sperren</button></div>
+    <div class="kpis">
+      <div class="card kpi"><div class="l">Depotwert</div><div class="v">${eur(d.gesamt)}</div><div class="s">davon Wertpapiere ${eur(d.wp)}</div></div>
+      <div class="card kpi"><div class="l">Cash</div><div class="v">${eur(d.cash)}</div><div class="s">Kaufkraft ${eur(d.kaufkraft)}</div></div>
+      <div class="card kpi"><div class="l">G/V heute</div><div class="v ${gvKlasse(P.INTRADAY)}">${gvTxt(P.INTRADAY)}</div><div class="s">1 Woche ${gvTxt(P.ONE_WEEK)}</div></div>
+      <div class="card kpi"><div class="l">G/V 1 Monat</div><div class="v ${gvKlasse(P.ONE_MONTH)}">${gvTxt(P.ONE_MONTH)}</div><div class="s">3 Monate ${gvTxt(P.THREE_MONTHS)}</div></div>
+      <div class="card kpi"><div class="l">G/V gesamt</div><div class="v ${gvKlasse(P.MAX)}">${gvTxt(P.MAX)}</div><div class="s">seit Depoteröffnung</div></div>
+    </div>
+    <div class="card pad"><h2>Positionen</h2>${d.pos.length ? `<table class="ptab" style="margin-top:8px"><tr><th>Wertpapier</th><th class="r opt">Einstand</th><th class="r opt">Kurs</th><th class="r">Wert</th><th class="r">G/V</th><th class="r">Ampel</th></tr>${zeilen}</table>`
+      : '<div class="small" style="margin-top:8px">Noch keine Positionen im Depot.</div>'}</div>
+    <p class="small" style="margin-top:14px">Nur Anzeige. Orders werden hier nie ausgelöst.</p>`;
+  $("#dlock").onclick = () => { DEP = null; try { localStorage.removeItem("depotpw"); } catch (e) {} depot(); };
+}
+
 function render() {
   if (!D) return;
   const [, view, arg] = (location.hash || "#/").split("/");
@@ -369,6 +466,7 @@ function render() {
   if (view === "aktie") aktie(decodeURIComponent(arg || ""));
   else if (view === "warnungen") warnungen();
   else if (view === "verlauf") verlauf();
+  else if (view === "depot") depot();
   else uebersicht();
 }
 addEventListener("hashchange", () => { render(); scrollTo(0, 0); });

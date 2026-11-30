@@ -1,0 +1,10 @@
+{
+ "v": 1,
+ "pub": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAENqonwPJzpTS5BUQwDwImbAObxyDO9GUAHeaPebOJhUve3SY+hVyORNFIWXu7EtzEJgmSzBZuR5LIQmYNAG09xg==",
+ "priv": {
+  "salt": "EjYUHtCuWxWGisONhll6HQ==",
+  "iv": "PSlhe7zczPron9S1",
+  "iter": 600000,
+  "data": "g77yZpzf077V9vrDzedFfQHVwwWi2JH05JAh3WAPWMkwA58puaRdiTwAX1q0dl6lsrap+MnUCD9tyOq5YS+2EwCrD4DlKup3yhhAqFvYvX2dC5HyS9uMZDK2DOFidi7QTqgua4obvBISYVvVs49OYeaaTZZMPYnqT4H9fC+RU8mJidLY6E67WPUYqAZ5cgCAO8Qx+9SK1HRaqQ=="
+ }
+}
