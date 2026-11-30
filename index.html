@@ -444,7 +444,7 @@ function depot() {
     <td class="r ${gvKlasse(p.gv)}">${gvTxt(p.gv)}<div class="small ${gvKlasse(p.gvp)}">${fmtPct(p.gvp)}</div></td>
     <td class="r">${a ? `<span class="pill ${a.signal}">${TXT[a.signal]}</span>` : '<span class="small">–</span>'}</td></tr>`; }).join("");
   $("#app").innerHTML = `
-    <div class="row between" style="flex-wrap:wrap;gap:10px;margin-bottom:18px"><div><h1>Depot</h1><p class="lead" style="margin:0">Scalable Capital · Stand ${d.stand ? fmtDT(d.stand) + " Uhr" : "–"}</p></div>
+    <div class="row between" style="flex-wrap:wrap;gap:10px;margin-bottom:18px"><div><h1>Depot</h1><p class="lead" style="margin:0">Scalable Capital · Stand ${d.stand ? fmtDT(d.stand) + " Uhr" : "–"}</p>${d.stand && Date.now() - new Date(d.stand) > 30 * 3600e3 && ![0, 1].includes(new Date().getDay()) ? '<div class="small" style="color:var(--amber);margin-top:4px">⚠ Daten älter als 30 h – evtl. ist der Scalable-Login auf dem PC abgelaufen (<code>sc login --local-read-only</code>).</div>' : ""}</div>
       <button class="seg" id="dlock" style="border:0;cursor:pointer;padding:8px 12px;font-weight:600;color:var(--accent)">Sperren</button></div>
     <div class="kpis">
       <div class="card kpi"><div class="l">Depotwert</div><div class="v">${eur(d.gesamt)}</div><div class="s">davon Wertpapiere ${eur(d.wp)}</div></div>
