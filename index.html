@@ -398,14 +398,17 @@ const feld = (o, ...n) => { for (const k of n) { const v = k.split(".").reduce((
 const eur = v => v == null ? "–" : v.toLocaleString("de-DE", {style: "currency", currency: "EUR"});
 const gvKlasse = v => v == null ? "" : v >= 0 ? "up" : "down";
 const gvTxt = v => v == null ? "–" : (v >= 0 ? "+" : "−") + eur(Math.abs(v));
+const huelle = x => x?.data?.result ?? x?.data ?? x;  // CLI liefert {ok, command, data: {result}}
 function depotNorm(r) {
-  const ov = r.overview || {}, ca = r.cash || {};
+  const ov = huelle(r.overview) || {}, ca = huelle(r.cash) || {}, ho = huelle(r.holdings);
   const perf = Object.fromEntries((ov.performance || []).map(p => [p.timeframe, feld(p, "simpleAbsoluteReturn", "simple_absolute_return")]));
-  const roh = feld(r.holdings, "holdings", "items") || (Array.isArray(r.holdings) ? r.holdings : []);
+  const menge = h => feld(h, "quantity", "position.quantity", "position.filled", "filled", "shares");
+  const roh = [...(feld(ho, "holdings", "items") || (Array.isArray(ho) ? ho : [])), ...(feld(ho, "crypto_items", "cryptoItems") || [])]
+    .filter(h => (menge(h) ?? 1) > 0);
   const pos = roh.map(h => {
-    const stueck = feld(h, "quantity", "position.quantity", "shares");
-    const wert = feld(h, "marketValue", "market_value", "position.marketValue", "valuation.value", "value");
-    const einst = feld(h, "fifoPrice", "fifo_price", "averagePrice", "average_price", "buyPrice");
+    const stueck = menge(h);
+    const wert = feld(h, "marketValue", "market_value", "position.marketValue", "position.market_value", "position.value", "valuation.value", "value");
+    const einst = feld(h, "fifoPrice", "fifo_price", "position.fifoPrice", "position.fifo_price", "averagePrice", "average_price", "buyPrice");
     const kurs = feld(h, "price", "lastPrice", "last_price", "quote.price") ?? (wert != null && stueck ? wert / stueck : null);
     const kosten = einst != null && stueck != null ? einst * stueck : null;
     const gv = wert != null && kosten != null ? wert - kosten : null;
