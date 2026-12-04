@@ -1,27 +1,27 @@
 {
- "stand": "2026-12-04T10:42:23+00:00",
+ "stand": "2026-12-04T15:16:02+00:00",
  "welt": {
-  "score": -0.5,
+  "score": -0.25,
   "gruende": [
-   "Welt-News: 0 positive / 2 negative Meldungen"
+   "Welt-News: 0 positive / 1 negative Meldungen"
   ]
  },
  "aktien": [
   {
    "ticker": "ALV.DE",
    "name": "Allianz",
-   "signal": "GRAU",
-   "text": "Halten",
-   "score": 24.64,
-   "kurs": 468.7,
-   "tag": 0.0097,
+   "signal": "GRÜN",
+   "text": "Kaufen",
+   "score": 25.15,
+   "kurs": 470.4,
+   "tag": 0.0134,
    "waehrung": "€",
    "abdeckung": 1.0,
    "faktoren": [
     {
      "key": "technik",
      "name": "Technik/Trend",
-     "punkte": 18.96,
+     "punkte": 19.11,
      "gruende": [
       {
        "text": "Kurs über 50-Tage-Linie",
@@ -36,23 +36,23 @@
        "punkte": 3.75
       },
       {
-       "text": "RSI 45 neutral",
+       "text": "RSI 46 neutral",
        "punkte": 0.0
       },
       {
-       "text": "Momentum 3 Monate +7%",
-       "punkte": 2.71
+       "text": "Momentum 3 Monate +8%",
+       "punkte": 2.86
       }
      ]
     },
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 1.06,
+     "punkte": 0.95,
      "gruende": [
       {
        "text": "KGV 14 (günstig)",
-       "punkte": 3.69
+       "punkte": 3.68
       },
       {
        "text": "PEG 2.0 (Preis fürs Wachstum)",
@@ -60,7 +60,7 @@
       },
       {
        "text": "Analysten-Kursziel -2% zum Kurs",
-       "punkte": -0.54
+       "punkte": -0.64
       }
      ]
     },
@@ -112,14 +112,14 @@
     {
      "key": "risiko",
      "name": "Risiko",
-     "punkte": 1.91,
+     "punkte": 1.9,
      "gruende": [
       {
        "text": "Schwankung 21% p.a. (niedrig)",
-       "punkte": 1.21
+       "punkte": 1.2
       },
       {
-       "text": "-2% unter 52-Wochen-Hoch",
+       "text": "-1% unter 52-Wochen-Hoch",
        "punkte": 0.0
       },
       {
@@ -131,11 +131,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": -2.5,
+     "punkte": -1.25,
      "gruende": [
       {
-       "text": "Welt-News: 0 positive / 2 negative Meldungen",
-       "punkte": -2.5
+       "text": "Welt-News: 0 positive / 1 negative Meldungen",
+       "punkte": -1.25
       }
      ]
     }
@@ -151,7 +151,7 @@
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-663d88fb?siteid=yhoof2&yptr=yahoo"
      }
     ],
-    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +1.1%), aus den News kommt kein klarer Impuls.",
+    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +1.5%), aus den News kommt kein klarer Impuls.",
     "tendenz": "steigend",
     "sicherheit": "gering",
     "punkte": 2.0,
@@ -162,7 +162,7 @@
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": 24.56,
+   "roh": 25.84,
    "news": []
   },
   {
@@ -170,16 +170,16 @@
    "name": "Carvana",
    "signal": "GRÜN",
    "text": "Kaufen",
-   "score": 24.05,
-   "kurs": 71.04,
-   "tag": -0.0222,
+   "score": 24.65,
+   "kurs": 71.34,
+   "tag": 0.0042,
    "waehrung": "$",
    "abdeckung": 0.77,
    "faktoren": [
     {
      "key": "technik",
      "name": "Technik/Trend",
-     "punkte": 9.05,
+     "punkte": 9.16,
      "gruende": [
       {
        "text": "Kurs über 50-Tage-Linie",
@@ -194,31 +194,31 @@
        "punkte": -4.87
       },
       {
-       "text": "RSI 50 neutral",
+       "text": "RSI 48 neutral",
        "punkte": 0.0
       },
       {
        "text": "Momentum 3 Monate -5%",
-       "punkte": -2.32
+       "punkte": -2.2
       }
      ]
     },
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 9.13,
+     "punkte": 8.9,
      "gruende": [
       {
        "text": "KGV 33 (fair)",
-       "punkte": -3.53
+       "punkte": -3.59
       },
       {
        "text": "PEG 0.3 (Preis fürs Wachstum)",
        "punkte": 7.16
       },
       {
-       "text": "Analysten-Kursziel +16% zum Kurs",
-       "punkte": 5.51
+       "text": "Analysten-Kursziel +15% zum Kurs",
+       "punkte": 5.34
       }
      ]
     },
@@ -281,11 +281,11 @@
      "punkte": -7.27,
      "gruende": [
       {
-       "text": "Schwankung 63% p.a. (hoch)",
+       "text": "Schwankung 62% p.a. (hoch)",
        "punkte": -4.55
       },
       {
-       "text": "-26% unter 52-Wochen-Hoch",
+       "text": "-25% unter 52-Wochen-Hoch",
        "punkte": 0.0
       },
       {
@@ -297,11 +297,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": -3.25,
+     "punkte": -1.62,
      "gruende": [
       {
-       "text": "Welt-News: 0 positive / 2 negative Meldungen",
-       "punkte": -3.25
+       "text": "Welt-News: 0 positive / 1 negative Meldungen",
+       "punkte": -1.62
       }
      ]
     }
@@ -309,18 +309,19 @@
    "warnungen": [],
    "lage": {
     "themen": [],
-    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +4.7%), aus den News kommt kein klarer Impuls.",
+    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +1.8%), aus den News kommt kein klarer Impuls.",
     "tendenz": "seitwärts",
     "sicherheit": "gering",
-    "punkte": 0.0,
+    "punkte": -1.0,
     "gruende": [
      "Kurs über der 50-Tage-Linie",
-     "langfristiger Abwärtstrend"
+     "langfristiger Abwärtstrend",
+     "Kurs 1 Monat -8%"
     ],
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": 22.32,
+   "roh": 23.83,
    "news": []
   },
   {
@@ -328,16 +329,16 @@
    "name": "Take-Two Interactive",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 16.85,
-   "kurs": 229.2,
-   "tag": -0.0462,
+   "score": 17.51,
+   "kurs": 229.9,
+   "tag": 0.0031,
    "waehrung": "$",
    "abdeckung": 1.0,
    "faktoren": [
     {
      "key": "technik",
      "name": "Technik/Trend",
-     "punkte": 11.28,
+     "punkte": 11.67,
      "gruende": [
       {
        "text": "Kurs über 50-Tage-Linie",
@@ -356,19 +357,19 @@
        "punkte": 0.0
       },
       {
-       "text": "Momentum 3 Monate +7%",
-       "punkte": 2.53
+       "text": "Momentum 3 Monate +8%",
+       "punkte": 2.92
       }
      ]
     },
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 11.26,
+     "punkte": 11.23,
      "gruende": [
       {
-       "text": "KGV 22 (fair)",
-       "punkte": 1.26
+       "text": "KGV 23 (fair)",
+       "punkte": 1.23
       },
       {
        "text": "Analysten-Kursziel +25% zum Kurs",
@@ -428,11 +429,11 @@
     {
      "key": "risiko",
      "name": "Risiko",
-     "punkte": -1.45,
+     "punkte": -1.4,
      "gruende": [
       {
        "text": "Schwankung 45% p.a. (mittel)",
-       "punkte": -2.15
+       "punkte": -2.1
       },
       {
        "text": "-11% unter 52-Wochen-Hoch",
@@ -447,11 +448,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": -2.5,
+     "punkte": -1.25,
      "gruende": [
       {
-       "text": "Welt-News: 0 positive / 2 negative Meldungen",
-       "punkte": -2.5
+       "text": "Welt-News: 0 positive / 1 negative Meldungen",
+       "punkte": -1.25
       }
      ]
     }
@@ -461,7 +462,7 @@
     "themen": [
      {
       "name": "Produkte & Technik",
-      "n": 3,
+      "n": 2,
       "wert": 0.0,
       "titel": "„GTA VI“ soll Take-Two Interactive noch langen Boom bescheren - Börsen-Zeitung",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaklZaTcySmVxcjAtSk5lczBrVXhnN2VJYXRPU0lkcTQtUWxlWFJMMzk5ckdrSkJNQkhoUUFFc2ZuNGo3aVVJWTNuNXJSZFZGS0hMT0Nhc0lBQUoya05VTjhyMHhjU2M3S3hFdDlWbTNEcHFLeThGU3lxV1lHNXhTZDg1cTc2ekNpekM0TjJZbElmQ0huMzdaTEJzSXBmSnZCYXdVdm1Fa3g?oc=5"
@@ -472,21 +473,28 @@
       "wert": 0.0,
       "titel": "Take-Two Interactive Software Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRHY3ZFlkX0h4ZGZ1dUZUcWh0Y1NmbVRJMDktTkZRSV80bU4tZDNSam90c1dHbjB0REJlbWVHMGViU0ZJdkQxN2V2U2Q3YUR4eS1SajdLZl9wY2ZCcXlQVTJrSE9LTEpWcFU4RjNfYmFSaDFyZ25LdVZtdFYtdzZEOGpwMVo0Ykt6eno3bmthVmxzREtLMG04bnVnQXZfZ1ZYaEx2WnZyVlB4ODczWnFoUmdfN19pbFJLNWZsLUJnV2JUTV9JMElEVmZ4bEdyYmNxdEM3c1ZCaDlXcjNJNWpkY0FhQUFMWGxQVlo2X1lwOVZKQzJXTU0xa2xZNE1CZw?oc=5"
+     },
+     {
+      "name": "Sonstiges",
+      "n": 1,
+      "wert": 0.0,
+      "titel": "How Grand Theft Auto VI Is Better Than a Steel Factory - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVmtSWDViNmk4VF9ULTJCZGlseWtGWE45TnRvQWJxbjhENVY1OU5CME45TjRiakZyZ3JMSFhhcDlIMFkxRTM2R2pTVVNVZWZUZHpzWVBaRUxpbGJRdW44MGxJaWFxcGd4OHVwZ1N5RzE2c3NNbjZaN2ZvX1FQV29iaF9scEZPMmpRRWNYc2dPR0VhQzhVSkV4RnBfaUFmeE04cmdRenFBV3Q5X0FjTFV5LWJWYllKbWMz?oc=5"
      }
     ],
-    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +0.8%), aus den News kommt kein klarer Impuls.",
+    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: -0.1%), aus den News kommt kein klarer Impuls.",
     "tendenz": "seitwärts",
     "sicherheit": "gering",
     "punkte": 1.0,
     "gruende": [
      "Kurs über der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
-     "Kurs 1 Monat +18%"
+     "Kurs 1 Monat +10%"
     ],
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": 20.53,
+   "roh": 22.18,
    "news": []
   },
   {
@@ -494,9 +502,9 @@
    "name": "Nvidia",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 10.22,
-   "kurs": 150.57,
-   "tag": -0.0076,
+   "score": 10.83,
+   "kurs": 137.54,
+   "tag": -0.0865,
    "waehrung": "$",
    "abdeckung": 1.0,
    "faktoren": [
@@ -518,11 +526,11 @@
        "punkte": -3.75
       },
       {
-       "text": "RSI 43 neutral",
+       "text": "RSI 39 neutral",
        "punkte": 0.0
       },
       {
-       "text": "Momentum 3 Monate -34%",
+       "text": "Momentum 3 Monate -39%",
        "punkte": -5.0
       }
      ]
@@ -530,18 +538,18 @@
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 17.89,
+     "punkte": 18.15,
      "gruende": [
       {
-       "text": "KGV 9 (günstig)",
-       "punkte": 5.31
+       "text": "KGV 8 (günstig)",
+       "punkte": 5.57
       },
       {
        "text": "PEG 0.2 (Preis fürs Wachstum)",
        "punkte": 5.91
       },
       {
-       "text": "Analysten-Kursziel +59% zum Kurs",
+       "text": "Analysten-Kursziel +74% zum Kurs",
        "punkte": 6.67
       }
      ]
@@ -583,7 +591,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Firmen-News: 25 Meldungen, neutral",
+       "text": "Firmen-News: 27 Meldungen, neutral",
        "punkte": 0.0
       }
      ]
@@ -605,11 +613,11 @@
      "punkte": -7.0,
      "gruende": [
       {
-       "text": "Schwankung 82% p.a. (hoch)",
+       "text": "Schwankung 84% p.a. (hoch)",
        "punkte": -3.5
       },
       {
-       "text": "-37% unter 52-Wochen-Hoch",
+       "text": "-42% unter 52-Wochen-Hoch",
        "punkte": -2.8
       },
       {
@@ -621,11 +629,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": -2.5,
+     "punkte": -1.25,
      "gruende": [
       {
-       "text": "Welt-News: 0 positive / 2 negative Meldungen",
-       "punkte": -2.5
+       "text": "Welt-News: 0 positive / 1 negative Meldungen",
+       "punkte": -1.25
       }
      ]
     }
@@ -659,15 +667,15 @@
       "name": "Produkte & Technik",
       "n": 9,
       "wert": 0.0,
-      "titel": "Nvidia-Chips in China: Wie Washington die westliche Sicherheit verspielte - FAZ",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZkoxcEQ2cVNfTmxlbDF2bFVVVGE1ZFQ2YWpxT2Y4VDFZbTFnNVZlbEhnNkQ1WUtPR0FUODExdWRfcnU4cFVzZTJTVFBIa1RaajFKakw1M2FTM1dKN3dTX2xtMEttRGNjLXViWHR6N1hOTkJHT1pUWUlRcFdheEk0bkdKdjR0MkJQVi1wQjdfcE1iNHM4YzlJRFQzTEkzSktlckYtdnVEdVJGX0lUX0xIb0hLbFNsVjFKOEpjQ1NGd2xkRDZu?oc=5"
+      "titel": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5"
      },
      {
       "name": "Recht & Behörden",
-      "n": 6,
+      "n": 7,
       "wert": 0.0,
-      "titel": "Drei Stunden Kreuzverhör vor dem US-Senat: Nvidia-Chef sagt wegen mutmaßlicher Spionageaffäre aus - tagesschau.de",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DVTZaZHhKRmNibHRHTHBKSXE3MVhERmt2b2l0Qmxqb3N2SEpVQm56R3BKbTVtQnpZZGdxM01oTjdQVmNoS3RqQ2VYcnItTnJOVVZGdDU5R2RETXFiTjh3?oc=5"
+      "titel": "Nvidia-Affäre: Wie Washington zugesehen hat, als die Chips nach China gelangten - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHhuQWpVY1pnNVMydEpyTTdGdEVfMWljZHlHdFY1c3h4Z0FmZGRKbjRHeFdpbmFyRzJaVDh2cjhJbFozekF2Vnp1THBHYlF2cUJYbGEySnJQSHVKbFlHQkRxMzd4QXpsVnFpSXZyeER3UFVURnM5dkExX1FJclBLUjdqV2pfdFYzZkdpUEoxMEhGLVFIbXlVaThhV0N3Ym1sR3ZWYnJMenMxRmRXdkFjZWh2YmpndEtxd0RKa2JNMmI3QjVjeVJodmpZM0M?oc=5"
      },
      {
       "name": "Management",
@@ -677,27 +685,34 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0hKMU5hZ3ZSYTM5d25VaWxLelUyLWFTXzJCcllKVkFzSTU5b1lEblRobGNXWnZzaVE0V3AzTVYtWG9uc2xpT2ZQNTlRU00zQnRtSG1KdUpyUUpEdDJBQVRMVndfVDRja1pUQkJsczkxNWJndDJDclhJcWpOem9JeXNHZ09MUUZm0gGOAUFVX3lxTE9SU1dZejNDOUxuamdKTmNyZWFIMk11QzMyOGtmUU1jV3FaV25sa3UxV1c5c1dVM1kzZ2JfNGtoOGluRnFJVXJJMlBWclBHZzNXcU0zcWF0dkxjaHo3NGJMbnZSdS16RE9YeS1BZ2ZvRVJjZXFESTU3YTZ0cllMZlk2ODB6U2dsczRZTVV0bmc?oc=5"
      },
      {
+      "name": "Kursbewegung",
+      "n": 1,
+      "wert": 0.0,
+      "titel": "Tech Stocks Slide After OpenAI Slowdown - The Wall Street Journal",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505"
+     },
+     {
       "name": "Sonstiges",
       "n": 7,
       "wert": 0.0,
-      "titel": "Nvidia-Chef Huang vor Ausschuss im US-Senat - tagesschau.de",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kVTZoR0pGVnF3dEc0NHBhMlZnbGR0d1RYMUFJbm42YW1LVzVjVEhDOFdtQUFsMXZfQ0s2Q3o4WkptRzhyMExnMk54WG1BNHN6d1dKSEY1MnZnb1BTeEVRUDJmS2lzVXRya2otRUlFWQ?oc=5"
+      "titel": "Jensen Huangs Kongress-Anhörung: Das Risiko der Nvidia-Abhängigkeit der USA - WirtschaftsWoche",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaHNRTklyaGJnUTNaZS1DQ1pwQVhvS25sZUs0V1FxbHdZaFJyUzdMeWpEbmxoYy1jUndJbWk3eXZTMm8zQ2NHT2FHWklPT0xrMENUVjZOOWRCTzhrWTYtNWRBMXRZTVBOamUxSzN1OVJkc2RTMDliRUtPUjh6d1A5OGJyS1lERHRPeXZwdmZVV3VtN25GSEsxZExORmlxeXVDZGtTb1U1Rl9xcFBMd0Y4MUJhQVFtQnRWV01SMWFlR004TXBPTEE?oc=5"
      }
     ],
-    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +1.0%), aus den News kommt kein klarer Impuls.",
+    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: -8.5%), aus den News kommt kein klarer Impuls.",
     "tendenz": "fallend",
     "sicherheit": "mittel",
     "punkte": -4.0,
     "gruende": [
      "Kurs unter der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
-     "Kurs 1 Monat -27%",
-     "Ampel-Score sinkt (+21 → +10)"
+     "Kurs 1 Monat -31%",
+     "Ampel-Score sinkt (+17 → +11)"
     ],
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": 11.15,
+   "roh": 12.67,
    "news": []
   },
   {
@@ -705,9 +720,9 @@
    "name": "Rheinmetall",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 8.24,
-   "kurs": 793.6,
-   "tag": 0.0368,
+   "score": 8.72,
+   "kurs": 797.4,
+   "tag": 0.0418,
    "waehrung": "€",
    "abdeckung": 1.0,
    "faktoren": [
@@ -729,11 +744,11 @@
        "punkte": -3.75
       },
       {
-       "text": "RSI 55 neutral",
+       "text": "RSI 56 neutral",
        "punkte": 0.0
       },
       {
-       "text": "Momentum 3 Monate -22%",
+       "text": "Momentum 3 Monate -21%",
        "punkte": -5.0
       }
      ]
@@ -741,18 +756,18 @@
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 11.84,
+     "punkte": 11.81,
      "gruende": [
       {
        "text": "KGV 17 (fair)",
-       "punkte": 2.64
+       "punkte": 2.61
       },
       {
        "text": "PEG 0.9 (Preis fürs Wachstum)",
        "punkte": 2.53
       },
       {
-       "text": "Analysten-Kursziel +45% zum Kurs",
+       "text": "Analysten-Kursziel +44% zum Kurs",
        "punkte": 6.67
       }
      ]
@@ -813,11 +828,11 @@
     {
      "key": "risiko",
      "name": "Risiko",
-     "punkte": -5.2,
+     "punkte": -5.22,
      "gruende": [
       {
        "text": "Schwankung 52% p.a. (hoch)",
-       "punkte": -3.1
+       "punkte": -3.12
       },
       {
        "text": "-58% unter 52-Wochen-Hoch",
@@ -832,11 +847,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": -2.5,
+     "punkte": -1.25,
      "gruende": [
       {
-       "text": "Welt-News: 0 positive / 2 negative Meldungen",
-       "punkte": -2.5
+       "text": "Welt-News: 0 positive / 1 negative Meldungen",
+       "punkte": -1.25
       }
      ]
     }
@@ -846,7 +861,7 @@
     "themen": [
      {
       "name": "Kursbewegung",
-      "n": 4,
+      "n": 3,
       "wert": 1.0,
       "titel": "European Stock Indexes Rise as Tech Rally Extends - The Wall Street Journal",
       "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo"
@@ -860,27 +875,27 @@
      },
      {
       "name": "Sonstiges",
-      "n": 8,
+      "n": 9,
       "wert": 1.0,
       "titel": "Rüstungsausgaben in der EU: Kaum Wachstum, aber steigende Schulden - FAZ",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGFsMVYwal9Pa1BUMU9rZGliZGhDLXdwbzVzMjB2c3dLUEVPNlZxcXVndDFCVUUzZXZnN3dvWXVZOGdXa1N2djhUWS1wT3FpbVNockhJdThST2dwUjlVTlpNQkxEcXRpMVJDUXgzdlJjM2FlNVB6UDZZcmpOT3RBNnZxWDh6a3pETjNUQ2p4RElZc0c2YldySDRaNG10WUZKSXBaYXRpWlVRRjM4TS11MG9iWE1yRm02RXE5X2FnbHk4QQ?oc=5"
      }
     ],
-    "einordnung": "Überwiegend gute Nachrichten, der Kurs reagiert aber kaum (Kurs 5 Tage: +0.3%). Entweder Skepsis am Markt oder der Rückenwind kommt noch.",
+    "einordnung": "Überwiegend gute Nachrichten, der Kurs reagiert aber kaum (Kurs 5 Tage: +0.8%). Entweder Skepsis am Markt oder der Rückenwind kommt noch.",
     "tendenz": "seitwärts",
     "sicherheit": "gering",
     "punkte": -1.5,
     "gruende": [
      "Kurs unter der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
-     "Kurs 1 Monat -6%",
-     "Ampel-Score steigt (+1 → +8)",
+     "Kurs 1 Monat -5%",
+     "Ampel-Score steigt (+1 → +9)",
      "Nachrichten überwiegend positiv (2:0)"
     ],
     "news_pos": 2,
     "news_neg": 0
    },
-   "roh": 8.0,
+   "roh": 9.2,
    "news": [
     {
      "wert": 1.0,
@@ -895,211 +910,13 @@
    ]
   },
   {
-   "ticker": "RIOT",
-   "name": "Riot Platforms",
-   "signal": "GRAU",
-   "text": "Halten",
-   "score": 0.67,
-   "kurs": 20.41,
-   "tag": -0.0145,
-   "waehrung": "$",
-   "abdeckung": 1.0,
-   "faktoren": [
-    {
-     "key": "technik",
-     "name": "Technik/Trend",
-     "punkte": 6.36,
-     "gruende": [
-      {
-       "text": "Kurs über 50-Tage-Linie",
-       "punkte": 6.25
-      },
-      {
-       "text": "Kurs über 200-Tage-Linie",
-       "punkte": 6.25
-      },
-      {
-       "text": "Abwärtstrend (Death Cross)",
-       "punkte": -3.75
-      },
-      {
-       "text": "RSI 62 neutral",
-       "punkte": 0.0
-      },
-      {
-       "text": "Momentum 3 Monate -6%",
-       "punkte": -2.39
-      }
-     ]
-    },
-    {
-     "key": "bewertung",
-     "name": "Bewertung",
-     "punkte": 20.0,
-     "gruende": [
-      {
-       "text": "Analysten-Kursziel +59% zum Kurs",
-       "punkte": 20.0
-      }
-     ]
-    },
-    {
-     "key": "fundamental",
-     "name": "Fundamentaldaten",
-     "punkte": -10.05,
-     "gruende": [
-      {
-       "text": "Umsatzwachstum +1%",
-       "punkte": 0.12
-      },
-      {
-       "text": "Gewinnwachstum -96%",
-       "punkte": -3.33
-      },
-      {
-       "text": "Nettomarge -211%",
-       "punkte": -3.33
-      },
-      {
-       "text": "Eigenkapitalrendite -51%",
-       "punkte": -3.33
-      },
-      {
-       "text": "Verschuldung 32% des Eigenkapitals",
-       "punkte": 1.5
-      },
-      {
-       "text": "Free Cashflow negativ",
-       "punkte": -1.67
-      }
-     ]
-    },
-    {
-     "key": "news_firma",
-     "name": "Firmen-/Nischen-News",
-     "punkte": -15.0,
-     "gruende": [
-      {
-       "text": "Firmen-News: 0 positive / 7 negative Meldungen",
-       "punkte": -15.0
-      }
-     ]
-    },
-    {
-     "key": "analysten",
-     "name": "Analysten",
-     "punkte": 8.0,
-     "gruende": [
-      {
-       "text": "22 Analysten raten im Schnitt: Kaufen (1.4)",
-       "punkte": 8.0
-      }
-     ]
-    },
-    {
-     "key": "risiko",
-     "name": "Risiko",
-     "punkte": -5.6,
-     "gruende": [
-      {
-       "text": "Schwankung 92% p.a. (hoch)",
-       "punkte": -3.5
-      },
-      {
-       "text": "-29% unter 52-Wochen-Hoch",
-       "punkte": 0.0
-      },
-      {
-       "text": "Beta 3.8",
-       "punkte": -2.1
-      }
-     ]
-    },
-    {
-     "key": "news_welt",
-     "name": "Welt-News/Makro",
-     "punkte": -2.5,
-     "gruende": [
-      {
-       "text": "Welt-News: 0 positive / 2 negative Meldungen",
-       "punkte": -2.5
-      }
-     ]
-    }
-   ],
-   "warnungen": [],
-   "lage": {
-    "themen": [
-     {
-      "name": "Produkte & Technik",
-      "n": 9,
-      "wert": -1.0,
-      "titel": "Verschlüsselung unsicher? Bitcoin-Kurs fällt auf Tief - FAZ",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzJJbTRKMVZLZ3duTlktYkRkSUp2MXZGVTc5VHFTSUVfQUZBWmNjWFNneHB2Ukd3UFU1ajd3MC10TnlkalphTDdjR3lFaGF5alpZSUR1Q0toaTRxamRoN3JrYkxUcV9lVFF0NkpLcXlnQ2dINWlNZlVUNWU5bjFGRVZXQUVuQXNoMjU5VFVDY1FuQ2g2VHprbl9uY0Y0REZ3LWdCeGpvcW5FWHNuenpRRg?oc=5"
-     },
-     {
-      "name": "Aufträge & Deals",
-      "n": 2,
-      "wert": 0.0,
-      "titel": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1VNMDBESDZDSmdYZ2hET3FQU0drWnhWdThIckZ1YnRHYm9hampRSWdMc2dtQnJOdmpBdERieXIxQXpwOXlFWkFZa0NqRkVwZzFXSjNkRUhHZ2VBd0xBT0NFNmNxRG1ERzd0c1pQU1FySm9FU1lZVi1qOW5xTEpxNGd1dTBTcElYeFRDUGFJTHkxRGFXVjUxODJzZ0ZXWGZVLXR4aFVFVzNrMXR3?oc=5"
-     }
-    ],
-    "einordnung": "Viele negative Schlagzeilen, der Kurs hält sich aber (Kurs 5 Tage: +22.6%). Der Markt nimmt die Meldungen bisher gelassen, vieles scheint eingepreist.",
-    "tendenz": "seitwärts",
-    "sicherheit": "gering",
-    "punkte": 0.5,
-    "gruende": [
-     "Kurs über der 50-Tage-Linie",
-     "langfristiger Abwärtstrend",
-     "Kurs 1 Monat +46%",
-     "Nachrichten überwiegend negativ (0:7)"
-    ],
-    "news_pos": 0,
-    "news_neg": 7
-   },
-   "roh": 1.21,
-   "news": [
-    {
-     "wert": -1.0,
-     "titel": "Verschlüsselung unsicher? Bitcoin-Kurs fällt auf Tief - FAZ",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzJJbTRKMVZLZ3duTlktYkRkSUp2MXZGVTc5VHFTSUVfQUZBWmNjWFNneHB2Ukd3UFU1ajd3MC10TnlkalphTDdjR3lFaGF5alpZSUR1Q0toaTRxamRoN3JrYkxUcV9lVFF0NkpLcXlnQ2dINWlNZlVUNWU5bjFGRVZXQUVuQXNoMjU5VFVDY1FuQ2g2VHprbl9uY0Y0REZ3LWdCeGpvcW5FWHNuenpRRg?oc=5"
-    },
-    {
-     "wert": -1.0,
-     "titel": "Bitcoin-Kurs aktuell: BTC fällt weiter – Kurs crasht unter 52.000 Dollar - WirtschaftsWoche",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2x0V0F1ZmllV3h5eXNhazRMejE3REhuSDB6MFJ2bkhsQllNcFI3YkZHbUlCT0NieklJWWpfXzdZMkJ0X1F5LVdpNTVTS05UTG1jcTQyNVI0LXdnZHdfLU5UUzZRVURCNWVuLUgwUDluY1VfTTY0UGstRXVPN1V6elNMdWdGc2NWUjBQdUNFSUtDbjBoanRBaUtaai1KUlFjS1hYZEVFeTNYcnoxN3VfVEEtdjZYSWx5eTRxSQ?oc=5"
-    },
-    {
-     "wert": -1.0,
-     "titel": "Bitcoin-Kurs: Fällt Bitcoin unter 50.000 Dollar? – Krypto-Crash beschleunigt sich - WirtschaftsWoche",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZUFEYUd5WGh3V3BaWDhQLXJrUGJVQW13ZVhpcUhWZVZidnJTWHotMmw4NlN1cUljalJnM0pQcllNOEVhbzZzRWhWcGFDTGRjLXNRa3h1MGtTcklDZkZFQkVpZXRnME5kWWFHRVc1cC1Gd1QyN0xPS0NVZTUtbVlMS0Y2V01wYkVqNlZPcTdvOG12YzFZZ2h4RHpGOVppRlBiR081WEN4dU4zaGVMUGhhd0xaUnpvR2w4dkhqVXBMQ0VnSHZrXzIxWDVFR0JHQQ?oc=5"
-    },
-    {
-     "wert": -1.0,
-     "titel": "Kurs gibt auch am Freitag nach – Bitcoin fällt unter die 51.000-Dollar-Marke - WirtschaftsWoche",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUUyM2pmTmpvQ25BWVlGY0pDd2dxUlNzbTh0VHRwQjNoRmQ5dEdqbGlQX3RrUGNsMGZteEI5YktBdW1nSFU2a1Jzd3JGNEtCbFozamV5THVjbGdlWUFpVGJYcS13Qm9DUnFqemV1R3NVTXd2Skh5OHZvSTJ0OFVpOGQ2b2NZNGdybWtSVU9iRjdDTGVScFpobkM0RktJYXIzWjFWdGpVYU9WZ25mczJIWHhyWVRaUQ?oc=5"
-    },
-    {
-     "wert": -1.0,
-     "titel": "Bitcoin-Kurs aktuell: BTC fällt weiter – Kurs crasht unter 55.000-Dollar-Marke - WirtschaftsWoche",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU3UyZzdnTVdMZ0VuRU00b3dMZ3dVQUlLemdWdFlxMGlFY2s4dko0QW5KWk1jN1JTUWpGSzBreWM1b3BPV2ZyM0tNdHpKUWpldDltcDZPS0padGdPOVFfYTZad1lWV3dGSlhEaW0yeFpDLUJQVjQyb2xJdUc5TXlkM1VWLVYzS2V6WTdRcW5TN0lPUUdDbHplOVRXbTcxc3N3UEdCNUlxTjFsYjBsd0l4Rm5uZEZvVkdPTjR6MnJ4eVpTV3hv?oc=5"
-    },
-    {
-     "wert": -1.0,
-     "titel": "Bitcoin-Kurs fällt auf Zwei-Jahres-Tief – Sicherheitsbedenken sorgen für Crash - WirtschaftsWoche",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSjdieGRuMS1jcHhETHJKVUVtaXZQQzVmMUF2cXpoYWZkbThHUGFkYXVoenpDV2JQQ25GOFJKakxIa05zU3ZnbWpZUjdyb1NNbXZIV0pyTG1QTF9YR2FsRXdpQVlnVjhLTUNSS1hWeGV5azRsd2tvcUI1Tmp6TXZFVjhyS1JYamhEb2l0WVloMGlkYzRQR2lxTHl1cm1veHdSMVJpdFVBT2t4Y0MzalVDSklxREowdGRRbDF3WVlRRi1VRnRCRG1ab2dfdEJXUQ?oc=5"
-    }
-   ]
-  },
-  {
    "ticker": "RCAT",
    "name": "Red Cat Holdings",
    "signal": "GRAU",
    "text": "Halten",
-   "score": -2.29,
-   "kurs": 2.56,
-   "tag": 0.0407,
+   "score": -1.7,
+   "kurs": 2.38,
+   "tag": -0.0684,
    "waehrung": "$",
    "abdeckung": 0.85,
    "faktoren": [
@@ -1121,11 +938,11 @@
        "punkte": -4.41
       },
       {
-       "text": "RSI 30 überverkauft (Rebound-Chance)",
+       "text": "RSI 29 überverkauft (Rebound-Chance)",
        "punkte": 5.88
       },
       {
-       "text": "Momentum 3 Monate -69%",
+       "text": "Momentum 3 Monate -73%",
        "punkte": -5.88
       }
      ]
@@ -1136,7 +953,7 @@
      "punkte": 23.53,
      "gruende": [
       {
-       "text": "Analysten-Kursziel +240% zum Kurs",
+       "text": "Analysten-Kursziel +265% zum Kurs",
        "punkte": 23.53
       }
      ]
@@ -1200,7 +1017,7 @@
        "punkte": -4.12
       },
       {
-       "text": "-85% unter 52-Wochen-Hoch",
+       "text": "-86% unter 52-Wochen-Hoch",
        "punkte": -3.29
       },
       {
@@ -1212,11 +1029,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": -2.94,
+     "punkte": -1.47,
      "gruende": [
       {
-       "text": "Welt-News: 0 positive / 2 negative Meldungen",
-       "punkte": -2.94
+       "text": "Welt-News: 0 positive / 1 negative Meldungen",
+       "punkte": -1.47
       }
      ]
     }
@@ -1224,29 +1041,228 @@
    "warnungen": [],
    "lage": {
     "themen": [],
-    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +45.5%), aus den News kommt kein klarer Impuls.",
+    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +26.9%), aus den News kommt kein klarer Impuls.",
     "tendenz": "fallend",
     "sicherheit": "mittel",
     "punkte": -3.0,
     "gruende": [
      "Kurs unter der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
-     "Kurs 1 Monat -43%"
+     "Kurs 1 Monat -40%"
     ],
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": -1.38,
+   "roh": 0.09,
    "news": []
+  },
+  {
+   "ticker": "RIOT",
+   "name": "Riot Platforms",
+   "signal": "GRAU",
+   "text": "Halten",
+   "score": -5.44,
+   "kurs": 18.41,
+   "tag": -0.0981,
+   "waehrung": "$",
+   "abdeckung": 1.0,
+   "faktoren": [
+    {
+     "key": "technik",
+     "name": "Technik/Trend",
+     "punkte": -8.75,
+     "gruende": [
+      {
+       "text": "Kurs über 50-Tage-Linie",
+       "punkte": 6.25
+      },
+      {
+       "text": "Kurs unter 200-Tage-Linie",
+       "punkte": -6.25
+      },
+      {
+       "text": "Abwärtstrend (Death Cross)",
+       "punkte": -3.75
+      },
+      {
+       "text": "RSI 54 neutral",
+       "punkte": 0.0
+      },
+      {
+       "text": "Momentum 3 Monate -17%",
+       "punkte": -5.0
+      }
+     ]
+    },
+    {
+     "key": "bewertung",
+     "name": "Bewertung",
+     "punkte": 20.0,
+     "gruende": [
+      {
+       "text": "Analysten-Kursziel +77% zum Kurs",
+       "punkte": 20.0
+      }
+     ]
+    },
+    {
+     "key": "fundamental",
+     "name": "Fundamentaldaten",
+     "punkte": -10.05,
+     "gruende": [
+      {
+       "text": "Umsatzwachstum +1%",
+       "punkte": 0.12
+      },
+      {
+       "text": "Gewinnwachstum -96%",
+       "punkte": -3.33
+      },
+      {
+       "text": "Nettomarge -211%",
+       "punkte": -3.33
+      },
+      {
+       "text": "Eigenkapitalrendite -51%",
+       "punkte": -3.33
+      },
+      {
+       "text": "Verschuldung 32% des Eigenkapitals",
+       "punkte": 1.5
+      },
+      {
+       "text": "Free Cashflow negativ",
+       "punkte": -1.67
+      }
+     ]
+    },
+    {
+     "key": "news_firma",
+     "name": "Firmen-/Nischen-News",
+     "punkte": -15.0,
+     "gruende": [
+      {
+       "text": "Firmen-News: 0 positive / 7 negative Meldungen",
+       "punkte": -15.0
+      }
+     ]
+    },
+    {
+     "key": "analysten",
+     "name": "Analysten",
+     "punkte": 8.0,
+     "gruende": [
+      {
+       "text": "22 Analysten raten im Schnitt: Kaufen (1.4)",
+       "punkte": 8.0
+      }
+     ]
+    },
+    {
+     "key": "risiko",
+     "name": "Risiko",
+     "punkte": -7.0,
+     "gruende": [
+      {
+       "text": "Schwankung 93% p.a. (hoch)",
+       "punkte": -3.5
+      },
+      {
+       "text": "-36% unter 52-Wochen-Hoch",
+       "punkte": -2.8
+      },
+      {
+       "text": "Beta 3.8",
+       "punkte": -2.1
+      }
+     ]
+    },
+    {
+     "key": "news_welt",
+     "name": "Welt-News/Makro",
+     "punkte": -1.25,
+     "gruende": [
+      {
+       "text": "Welt-News: 0 positive / 1 negative Meldungen",
+       "punkte": -1.25
+      }
+     ]
+    }
+   ],
+   "warnungen": [],
+   "lage": {
+    "themen": [
+     {
+      "name": "Produkte & Technik",
+      "n": 10,
+      "wert": -1.0,
+      "titel": "Crypto Plunge: AI Goes From Bitcoin’s Protector to Its Predator - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMDFUTTBSNUxvZVZibU1KS3ByclJYRDJSNFZrUkVCcUdlcW9kbEVEMDlzYm9hUFFVOWotRld4WHpiSVAzd3ZjX25FRVhHNFpIT1NhVFhFVVYxaEVVRm9HUXBhLVNIb2RmaGpZRmpRXzRubnZFT09BUWxYQzVtV1dTLTFMMHBGeUM0UU42c2hGcnRVcnpCdVBMUUJZSW8tT2JTZmZ3anprV3A1RXNwWHF0LVhDYnZWT00?oc=5"
+     },
+     {
+      "name": "Aufträge & Deals",
+      "n": 2,
+      "wert": 0.0,
+      "titel": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1VNMDBESDZDSmdYZ2hET3FQU0drWnhWdThIckZ1YnRHYm9hampRSWdMc2dtQnJOdmpBdERieXIxQXpwOXlFWkFZa0NqRkVwZzFXSjNkRUhHZ2VBd0xBT0NFNmNxRG1ERzd0c1pQU1FySm9FU1lZVi1qOW5xTEpxNGd1dTBTcElYeFRDUGFJTHkxRGFXVjUxODJzZ0ZXWGZVLXR4aFVFVzNrMXR3?oc=5"
+     }
+    ],
+    "einordnung": "Viele negative Schlagzeilen, der Kurs hält sich aber (Kurs 5 Tage: +4.3%). Der Markt nimmt die Meldungen bisher gelassen, vieles scheint eingepreist.",
+    "tendenz": "seitwärts",
+    "sicherheit": "gering",
+    "punkte": -0.5,
+    "gruende": [
+     "Kurs über der 50-Tage-Linie",
+     "langfristiger Abwärtstrend",
+     "Kurs 1 Monat +20%",
+     "Ampel-Score sinkt (+3 → -5)",
+     "Nachrichten überwiegend negativ (0:7)"
+    ],
+    "news_pos": 0,
+    "news_neg": 7
+   },
+   "roh": -14.05,
+   "news": [
+    {
+     "wert": -1.0,
+     "titel": "Crypto Plunge: AI Goes From Bitcoin’s Protector to Its Predator - Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMDFUTTBSNUxvZVZibU1KS3ByclJYRDJSNFZrUkVCcUdlcW9kbEVEMDlzYm9hUFFVOWotRld4WHpiSVAzd3ZjX25FRVhHNFpIT1NhVFhFVVYxaEVVRm9HUXBhLVNIb2RmaGpZRmpRXzRubnZFT09BUWxYQzVtV1dTLTFMMHBGeUM0UU42c2hGcnRVcnpCdVBMUUJZSW8tT2JTZmZ3anprV3A1RXNwWHF0LVhDYnZWT00?oc=5"
+    },
+    {
+     "wert": -1.0,
+     "titel": "Verschlüsselung unsicher? Bitcoin-Kurs fällt auf Tief - FAZ",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzJJbTRKMVZLZ3duTlktYkRkSUp2MXZGVTc5VHFTSUVfQUZBWmNjWFNneHB2Ukd3UFU1ajd3MC10TnlkalphTDdjR3lFaGF5alpZSUR1Q0toaTRxamRoN3JrYkxUcV9lVFF0NkpLcXlnQ2dINWlNZlVUNWU5bjFGRVZXQUVuQXNoMjU5VFVDY1FuQ2g2VHprbl9uY0Y0REZ3LWdCeGpvcW5FWHNuenpRRg?oc=5"
+    },
+    {
+     "wert": -1.0,
+     "titel": "Bitcoin-Kurs: Fällt Bitcoin unter 50.000 Dollar? – Krypto-Crash beschleunigt sich - WirtschaftsWoche",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZUFEYUd5WGh3V3BaWDhQLXJrUGJVQW13ZVhpcUhWZVZidnJTWHotMmw4NlN1cUljalJnM0pQcllNOEVhbzZzRWhWcGFDTGRjLXNRa3h1MGtTcklDZkZFQkVpZXRnME5kWWFHRVc1cC1Gd1QyN0xPS0NVZTUtbVlMS0Y2V01wYkVqNlZPcTdvOG12YzFZZ2h4RHpGOVppRlBiR081WEN4dU4zaGVMUGhhd0xaUnpvR2w4dkhqVXBMQ0VnSHZrXzIxWDVFR0JHQQ?oc=5"
+    },
+    {
+     "wert": -1.0,
+     "titel": "Bitcoin-Kurs aktuell: BTC fällt weiter – Kurs crasht unter 55.000-Dollar-Marke - WirtschaftsWoche",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU3UyZzdnTVdMZ0VuRU00b3dMZ3dVQUlLemdWdFlxMGlFY2s4dko0QW5KWk1jN1JTUWpGSzBreWM1b3BPV2ZyM0tNdHpKUWpldDltcDZPS0padGdPOVFfYTZad1lWV3dGSlhEaW0yeFpDLUJQVjQyb2xJdUc5TXlkM1VWLVYzS2V6WTdRcW5TN0lPUUdDbHplOVRXbTcxc3N3UEdCNUlxTjFsYjBsd0l4Rm5uZEZvVkdPTjR6MnJ4eVpTV3hv?oc=5"
+    },
+    {
+     "wert": -1.0,
+     "titel": "Kurs gibt auch am Freitag nach – Bitcoin fällt unter die 51.000-Dollar-Marke - WirtschaftsWoche",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUUyM2pmTmpvQ25BWVlGY0pDd2dxUlNzbTh0VHRwQjNoRmQ5dEdqbGlQX3RrUGNsMGZteEI5YktBdW1nSFU2a1Jzd3JGNEtCbFozamV5THVjbGdlWUFpVGJYcS13Qm9DUnFqemV1R3NVTXd2Skh5OHZvSTJ0OFVpOGQ2b2NZNGdybWtSVU9iRjdDTGVScFpobkM0RktJYXIzWjFWdGpVYU9WZ25mczJIWHhyWVRaUQ?oc=5"
+    },
+    {
+     "wert": -1.0,
+     "titel": "Bitcoin-Kurs fällt auf Zwei-Jahres-Tief – Sicherheitsbedenken sorgen für Crash - WirtschaftsWoche",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSjdieGRuMS1jcHhETHJKVUVtaXZQQzVmMUF2cXpoYWZkbThHUGFkYXVoenpDV2JQQ25GOFJKakxIa05zU3ZnbWpZUjdyb1NNbXZIV0pyTG1QTF9YR2FsRXdpQVlnVjhLTUNSS1hWeGV5azRsd2tvcUI1Tmp6TXZFVjhyS1JYamhEb2l0WVloMGlkYzRQR2lxTHl1cm1veHdSMVJpdFVBT2t4Y0MzalVDSklxREowdGRRbDF3WVlRRi1VRnRCRG1ab2dfdEJXUQ?oc=5"
+    }
+   ]
   },
   {
    "ticker": "INTC",
    "name": "Intel",
    "signal": "ROT",
    "text": "Verkaufen",
-   "score": -27.37,
-   "kurs": 63.06,
-   "tag": 0.0423,
+   "score": -26.27,
+   "kurs": 57.78,
+   "tag": -0.0837,
    "waehrung": "$",
    "abdeckung": 1.0,
    "faktoren": [
@@ -1268,11 +1284,11 @@
        "punkte": -3.75
       },
       {
-       "text": "RSI 52 neutral",
+       "text": "RSI 48 neutral",
        "punkte": 0.0
       },
       {
-       "text": "Momentum 3 Monate -34%",
+       "text": "Momentum 3 Monate -45%",
        "punkte": -5.0
       }
      ]
@@ -1280,14 +1296,14 @@
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 4.87,
+     "punkte": 6.34,
      "gruende": [
       {
-       "text": "KGV 35 (teuer)",
-       "punkte": -5.13
+       "text": "KGV 32 (fair)",
+       "punkte": -3.66
       },
       {
-       "text": "Analysten-Kursziel +41% zum Kurs",
+       "text": "Analysten-Kursziel +54% zum Kurs",
        "punkte": 10.0
       }
      ]
@@ -1329,7 +1345,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Firmen-News: 2 Meldungen, neutral",
+       "text": "Firmen-News: 3 Meldungen, neutral",
        "punkte": 0.0
       }
      ]
@@ -1351,11 +1367,11 @@
      "punkte": -7.0,
      "gruende": [
       {
-       "text": "Schwankung 99% p.a. (hoch)",
+       "text": "Schwankung 100% p.a. (hoch)",
        "punkte": -3.5
       },
       {
-       "text": "-55% unter 52-Wochen-Hoch",
+       "text": "-59% unter 52-Wochen-Hoch",
        "punkte": -2.8
       },
       {
@@ -1367,11 +1383,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": -2.5,
+     "punkte": -1.25,
      "gruende": [
       {
-       "text": "Welt-News: 0 positive / 2 negative Meldungen",
-       "punkte": -2.5
+       "text": "Welt-News: 0 positive / 1 negative Meldungen",
+       "punkte": -1.25
       }
      ]
     }
@@ -1380,11 +1396,18 @@
    "lage": {
     "themen": [
      {
+      "name": "Zahlen & Prognose",
+      "n": 1,
+      "wert": 0.0,
+      "titel": "Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing - Reuters",
+      "link": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+     },
+     {
       "name": "Kursbewegung",
       "n": 1,
       "wert": 0.0,
-      "titel": "BC-Most Active Stocks - Associated Press",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153020572.html"
+      "titel": "Stocks to Watch: Nvidia, Sandisk, CoreWeave, Strategy - The Wall Street Journal",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo"
      },
      {
       "name": "Recht & Behörden",
@@ -1394,7 +1417,7 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdzJpWmxoZ3B1ZjlnWkYwcmFxeGNsQkU2VHFnWVU0V3E3WHc2d1hoUFFoNkoyTWlxdjF2RUR4QXhfMUFKOWtHZFJfYlBpcTNEZkRfQmdkR0t2WTFtY1V5M0JCVnJ4a1pVdmY4bFNxMU1vQXY1bEF1cFpFeTBDQVhMWE41YldjRlNMWWF5ei0tSlVReWd5OGRxOGZnX2lQSEdPdVl3MlhLNVJ3SFV1M3FpbnpDZ3YtSm9qajJkMU1NNi1wdWV4WE9j?oc=5"
      }
     ],
-    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +15.8%), aus den News kommt kein klarer Impuls.",
+    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +0.7%), aus den News kommt kein klarer Impuls.",
     "tendenz": "fallend",
     "sicherheit": "gering",
     "punkte": -2.0,
@@ -1405,7 +1428,7 @@
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": -26.11,
+   "roh": -23.39,
    "news": []
   }
  ]
