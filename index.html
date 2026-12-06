@@ -142,7 +142,7 @@ select{font:inherit;color:var(--text);background:var(--surface);border:1px solid
 <header><div class="wrap bar">
   <a class="logo" href="#/"><i><svg width="18" height="18" viewBox="0 0 32 32"><path d="M5 22l7-7 5 5 10-11" stroke="white" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Aktien-Portal</span></a>
   <nav class="tabs" id="tabs">
-    <a href="#/" data-t="">Übersicht</a><a href="#/depot" data-t="depot">Depot</a><a href="#/verlauf" data-t="verlauf">Verlauf</a><a href="#/warnungen" data-t="warnungen">Warnungen</a>
+    <a href="#/" data-t="">Übersicht</a><a href="#/depot" data-t="depot">Depot</a><a href="#/verlauf" data-t="verlauf">Verlauf</a><a href="#/warnungen" data-t="warnungen">Warnungen</a><a href="#/bot" data-t="bot">Papier-Bot</a>
   </nav>
   <span class="stand" id="stand"></span>
   <button class="icon-btn" id="theme" title="Hell/Dunkel"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
@@ -174,9 +174,9 @@ $("#theme").onclick = () => {
 
 async function laden() {
   const get = async (f, leer) => { try { const r = await fetch("daten/" + f + "?v=" + Date.now()); return r.ok ? await r.json() : leer; } catch (e) { return leer; } };
-  const [akt, kurse, hist, warn, denc, dkey] = await Promise.all([get("aktuell.json", null), get("kurse.json", {}), get("historie.json", {}), get("warnungen.json", []), get("depot.enc.json", null), get("depot-schluessel.json", null)]);
+  const [akt, kurse, hist, warn, denc, dkey, bot] = await Promise.all([get("aktuell.json", null), get("kurse.json", {}), get("historie.json", {}), get("warnungen.json", []), get("depot.enc.json", null), get("depot-schluessel.json", null), get("papier.json", null)]);
   if (!akt) { $("#app").innerHTML = '<div class="empty">Noch keine Daten vorhanden.</div>'; return; }
-  D = {akt, kurse, hist, warn, denc, dkey};
+  D = {akt, kurse, hist, warn, denc, dkey, bot};
   await depotAuto();
   $("#stand").textContent = "Stand " + fmtDT(akt.stand) + " Uhr";
   render();
@@ -202,7 +202,7 @@ function linie(el, pts, o = {}) {
   if (!pts || pts.length < 2) { el.innerHTML = '<div class="empty">Noch zu wenig Daten – der Verlauf füllt sich mit jedem Lauf.</div>'; return; }
   const W = el.clientWidth || 300, H = el.clientHeight || 200, spark = !!o.spark;
   const m = spark ? {l: 0, r: 0, t: 3, b: 3} : {l: 46, r: 12, t: 10, b: 24};
-  const ys = pts.map(p => p[1]).concat((o.refs || []).map(r => r.y));
+  const ys = pts.map(p => p[1]).concat((o.refs || []).map(r => r.y), (o.zweit?.pts || []).map(p => p[1]));
   let lo = Math.min(...ys), hi = Math.max(...ys);
   if (o.yMin != null) lo = Math.min(lo, o.yMin); if (o.yMax != null) hi = Math.max(hi, o.yMax);
   const pad = (hi - lo) * .08 || 1; lo -= pad; hi += pad;
@@ -226,7 +226,7 @@ function linie(el, pts, o = {}) {
   const area = d + `L${X(pts.length - 1)} ${H - m.b}L${X(0)} ${H - m.b}Z`, gid = "g" + Math.random().toString(36).slice(2);
   el.insertAdjacentHTML("beforeend", `<svg width="${W}" height="${H}" style="display:block;overflow:visible">
     <defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".16"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
-    ${g}<path d="${area}" fill="url(#${gid})"/><path d="${d}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    ${g}<path d="${area}" fill="url(#${gid})"/>${o.zweit ? `<path d="${o.zweit.pts.map((p, i) => (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(p[1]).toFixed(1)).join("")}" fill="none" stroke="${o.zweit.color}" stroke-width="2" stroke-dasharray="5 4"/>` : ""}<path d="${d}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     ${(o.dots || []).map(i => `<circle cx="${X(i.i)}" cy="${Y(pts[i.i][1])}" r="4.5" fill="${i.color}" stroke="${css("--surface")}" stroke-width="2"/>`).join("")}
     <g class="hov" style="display:none"><line y1="${m.t}" y2="${H - m.b}" stroke="${css("--line-strong")}"/><circle r="5" fill="${col}" stroke="${css("--surface")}" stroke-width="2"/></g>
     <rect x="0" y="0" width="${W}" height="${H}" fill="transparent"/></svg><div class="tip"></div>`);
@@ -237,7 +237,7 @@ function linie(el, pts, o = {}) {
     const x = X(i), y = Y(pts[i][1]);
     hov.style.display = ""; $("line", hov).setAttribute("x1", x); $("line", hov).setAttribute("x2", x);
     $("circle", hov).setAttribute("cx", x); $("circle", hov).setAttribute("cy", y);
-    tip.innerHTML = `<b>${o.fmt ? o.fmt(pts[i]) : fmtNum(pts[i][1])}</b> · ${new Date(pts[i][0]).toLocaleDateString("de-DE")}`;
+    tip.innerHTML = `<b>${o.fmt ? o.fmt(pts[i], i) : fmtNum(pts[i][1])}</b> · ${new Date(pts[i][0]).toLocaleDateString("de-DE")}`;
     tip.style.left = Math.max(60, Math.min(W - 60, x)) + "px"; tip.style.top = y + "px"; tip.style.opacity = 1; };
   svg.addEventListener("pointermove", e => zeig(e.clientX));
   svg.addEventListener("pointerdown", e => zeig(e.clientX));
@@ -462,6 +462,56 @@ function depot() {
   $("#dlock").onclick = () => { DEP = null; try { localStorage.removeItem("depotpw"); } catch (e) {} depot(); };
 }
 
+// ---------- Papier-Bot (Spielgeld) ----------
+const AKT = {KAUF: ["GRÜN", "Kauf"], VERKAUF: ["ROT", "Verkauf"], KAUF_PLAN: ["GRAU", "Kaufplan"], VERKAUF_PLAN: ["GRAU", "Verkaufsplan"], KEIN_KAUF: ["GRAU", "Kein Kauf"], ANPASSUNG: ["GRAU", "Anpassung"]};
+const fmtTag = s => new Date(s).toLocaleDateString("de-DE", {weekday: "short", day: "2-digit", month: "2-digit", year: "numeric"});
+function papierBot() {
+  const B = D.bot;
+  if (!B) { $("#app").innerHTML = '<div class="empty">Noch keine Daten vom Papier-Bot. Sie kommen nach dem nächsten Lauf (Mo–Fr 23:45 Uhr).</div>'; return; }
+  const r1 = B.verlauf.R1 || [], kern = B.verlauf.KERN || [], K = B.kapital;
+  const w = r1.at(-1)?.[1] ?? K, wk = kern.at(-1)?.[1] ?? K;
+  const dd = v => v.length ? Math.min(...v.map((p, i) => p[1] / Math.max(...v.slice(0, i + 1).map(q => q[1])) - 1)) : 0;
+  const T = B.trades_gesamt, inv = r1.at(-1)?.[2] ?? 0;
+  const posZ = B.pos.map(p => `<tr><td><b>${esc(p.ticker)}</b><div class="small">seit ${fmtDate(p.datum)}${p.raus ? " · verkauft zur Eröffnung" : ""}</div></td>
+    <td class="r opt">${eur(p.ein)}</td><td class="r">${eur(p.kurs)}</td><td class="r opt">${eur(p.stop)}</td>
+    <td class="r ${gvKlasse(p.kurs / p.ein - 1)}">${fmtPct(p.kurs / p.ein - 1)}</td><td class="r" style="font-weight:600">${eur(p.wert)}</td></tr>`).join("");
+  const trZ = B.trades.slice().reverse().slice(0, 20).map(t => `<tr><td><b>${esc(t.ticker)}</b><div class="small">${esc(t.grund || "")}</div></td>
+    <td class="r opt">${fmtDate(t.einstieg_datum)} → ${fmtDate(t.ausstieg_datum)}</td><td class="r opt">${eur(t.einstieg)} → ${eur(t.ausstieg)}</td>
+    <td class="r ${gvKlasse(t.pnl)}">${gvTxt(t.pnl)}<div class="small ${gvKlasse(t.ret)}">${fmtPct(t.ret)}</div></td></tr>`).join("");
+  const entZ = B.entscheidungen.slice(0, 15).map(e => { const [c, n] = AKT[e.aktion] || ["GRAU", e.aktion];
+    const t = e.aktion === "KAUF_PLAN" ? e.kandidaten.slice(0, 5).map(k => k.ticker).join(", ") : Array.isArray(e.ticker) ? e.ticker.slice(0, 5).join(", ") : e.ticker || "";
+    return `<tr><td style="white-space:nowrap">${fmtDate(e.datum)}<div class="small">${esc(e.id)}</div></td><td><span class="pill ${c}">${n}</span></td>
+    <td><b>${esc(t)}</b><div class="small">${esc(e.begruendung || "")}${e.ergebnis ? " · " + fmtPct(e.ergebnis.ret) + " nach Kosten" : ""}</div></td></tr>`; }).join("");
+  const P = B.plan;
+  $("#app").innerHTML = `
+    <div style="margin-bottom:18px"><h1>Papier-Bot</h1><p class="lead" style="margin:0">Regel ${esc(B.regelwerk)} · Spielgeld ${eur(K)} · Start ${fmtDate(B.start)} · Stand ${fmtTag(B.stand)} (Schlusskurse). Gehandelt wird zur US-Eröffnung (15:30 Uhr).</p></div>
+    <div class="kpis">
+      <div class="card kpi"><div class="l">Bot R1</div><div class="v">${eur(w)}</div><div class="s ${gvKlasse(w - K)}">${fmtPct(w / K - 1)} seit Start</div></div>
+      <div class="card kpi"><div class="l">MSCI World halten</div><div class="v">${eur(wk)}</div><div class="s ${gvKlasse(wk - K)}">${fmtPct(wk / K - 1)} seit Start</div></div>
+      <div class="card kpi"><div class="l">Bot vs. ETF</div><div class="v ${gvKlasse(w - wk)}">${gvTxt(w - wk)}</div><div class="s">Max. Rückgang ${fmtPct(dd(r1))} / ETF ${fmtPct(dd(kern))}</div></div>
+      <div class="card kpi"><div class="l">Trades fertig</div><div class="v">${T.n}</div><div class="s">${T.n ? `Treffer ${fmtPct(T.treffer / T.n).replace("+", "")} · Ø ${fmtPct(T.ret_summe / T.n)}` : "noch keine"}</div></div>
+      <div class="card kpi"><div class="l">Investiert</div><div class="v">${fmtPct(inv).replace("+", "")}</div><div class="s">${B.pos.length} von 5 Plätzen · Cash ${eur(B.cash)}</div></div>
+    </div>
+    <div class="two" style="margin-top:0">
+      <div class="card pad"><h2>Bot vs. MSCI World</h2><div class="chart" id="bch"></div>
+        <div class="legend"><span><b style="color:var(--accent)">━</b> Bot R1</span><span><b style="color:var(--muted)">┅</b> MSCI-World-ETF halten</span></div></div>
+      <div class="card pad"><h2>Plan für ${fmtTag(P.tag)}</h2>
+        <p style="margin:10px 0 4px"><span class="pill ROT">Verkaufen</span></p>
+        <div>${P.verkauf.length ? P.verkauf.map(v => `<b>${esc(v.ticker)}</b> <span class="small">${esc(v.grund)}</span>`).join("<br>") : '<span class="small">nichts</span>'}</div>
+        <p style="margin:14px 0 4px"><span class="pill GRÜN">Kaufen</span> <span class="small">${P.frei} freie Plätze</span></p>
+        <div>${P.kauf.length ? `<b>${P.kauf.map(esc).join(", ")}</b>${P.nachruecker.length ? `<div class="small">Nachrücker: ${P.nachruecker.map(esc).join(", ")}</div>` : ""}` : '<span class="small">nichts</span>'}</div>
+        <p class="small" style="margin-top:14px">Kauf: Vortag ≥ 5 % unter 10-Tage-Hoch und gefallen, heute höher. Verkauf: Schluss über 5-Tage-Schnitt oder nach 10 Tagen; Notstopp 3 × ATR20.</p></div>
+    </div>
+    <div class="card pad" style="margin-top:12px"><h2>Offene Positionen</h2>${B.pos.length ? `<table class="ptab" style="margin-top:8px"><tr><th>Aktie</th><th class="r opt">Kaufkurs</th><th class="r">Kurs</th><th class="r opt">Notstopp</th><th class="r">Ergebnis</th><th class="r">Wert</th></tr>${posZ}</table>` : '<div class="small" style="margin-top:8px">Keine offenen Positionen.</div>'}</div>
+    <div class="card pad" style="margin-top:12px"><h2>Letzte Trades</h2>${T.n ? `<table class="ptab" style="margin-top:8px"><tr><th>Aktie</th><th class="r opt">Zeitraum</th><th class="r opt">Kauf → Verkauf</th><th class="r">Ergebnis</th></tr>${trZ}</table>` : '<div class="small" style="margin-top:8px">Noch keine abgeschlossenen Trades.</div>'}</div>
+    <div class="card pad" style="margin-top:12px"><h2>Letzte Entscheidungen</h2><table class="ptab" style="margin-top:8px">${entZ}</table></div>
+    <p class="small" style="margin-top:14px">Spielgeld, kein echtes Geld. Kurse in EUR nach Kosten (PRIME+, Spread, Schlupf) und Steuer.</p>`;
+  const km = Object.fromEntries(kern.map(p => [p[0], p[1]]));
+  const pts = r1.map(p => [p[0], p[1]]), zw = r1.map(p => [p[0], km[p[0]] ?? null]);
+  linie($("#bch"), pts, {zweit: zw.every(p => p[1] != null) ? {pts: zw, color: css("--muted")} : null, refs: [{y: K, label: "Start", color: css("--muted")}],
+    fmt: (p, i) => `Bot ${eur(p[1])} · ETF ${eur(zw[i][1])}`});
+}
+
 function render() {
   if (!D) return;
   const [, view, arg] = (location.hash || "#/").split("/");
@@ -470,6 +520,7 @@ function render() {
   else if (view === "warnungen") warnungen();
   else if (view === "verlauf") verlauf();
   else if (view === "depot") depot();
+  else if (view === "bot") papierBot();
   else uebersicht();
 }
 addEventListener("hashchange", () => { render(); scrollTo(0, 0); });
