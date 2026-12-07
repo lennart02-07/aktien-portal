@@ -1,5 +1,15 @@
 [
 {
+"zeit": "2026-12-07T17:37:32.343396+00:00",
+"ticker": "INTC",
+"name": "Intel",
+"stufe": "mittel",
+"kat": "Kurssturz",
+"titel": "Intel verliert heute -7.0%",
+"link": "https://finance.yahoo.com/quote/INTC",
+"tag": -0.07015894137747025
+},
+{
 "zeit": "2026-12-07T16:37:34.493430+00:00",
 "ticker": "NVDA",
 "name": "Nvidia",
