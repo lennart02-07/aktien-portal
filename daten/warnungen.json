@@ -1,5 +1,15 @@
 [
 {
+"zeit": "2026-12-07T14:37:33.333079+00:00",
+"ticker": "NVDA",
+"name": "Nvidia",
+"stufe": "mittel",
+"kat": "Kurssturz",
+"titel": "Nvidia verliert heute -8.7%",
+"link": "https://finance.yahoo.com/quote/NVDA",
+"tag": -0.08662916294201684
+},
+{
 "zeit": "2026-12-06T21:07:45.511781+00:00",
 "ticker": "NVDA",
 "name": "Nvidia",
