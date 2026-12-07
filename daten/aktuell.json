@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-06T21:14:46+00:00",
+ "stand": "2026-12-07T06:31:21+00:00",
  "welt": {
-  "score": 0.0,
+  "score": 0.25,
   "gruende": [
-   "Welt-News: 1 positive / 1 negative Meldungen"
+   "Welt-News: 1 positive / 0 negative Meldungen"
   ]
  },
  "aktien": [
@@ -12,7 +12,7 @@
    "name": "Carvana",
    "signal": "GRÜN",
    "text": "Kaufen",
-   "score": 24.71,
+   "score": 25.6,
    "kurs": 73.18,
    "tag": 0.0301,
    "waehrung": "$",
@@ -139,11 +139,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": 0.0,
+     "punkte": 1.62,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
-       "punkte": 0.0
+       "text": "Welt-News: 1 positive / 0 negative Meldungen",
+       "punkte": 1.62
       }
      ]
     }
@@ -163,15 +163,15 @@
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": 25.33,
+   "roh": 26.96,
    "news": []
   },
   {
    "ticker": "TTWO",
    "name": "Take-Two Interactive",
-   "signal": "GRAU",
-   "text": "Halten",
-   "score": 23.37,
+   "signal": "GRÜN",
+   "text": "Kaufen",
+   "score": 25.43,
    "kurs": 232.38,
    "tag": 0.0139,
    "waehrung": "$",
@@ -290,11 +290,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": 0.0,
+     "punkte": 1.25,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
-       "punkte": 0.0
+       "text": "Welt-News: 1 positive / 0 negative Meldungen",
+       "punkte": 1.25
       }
      ]
     }
@@ -332,13 +332,13 @@
      "Kurs über der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
      "Kurs 1 Monat +11%",
-     "Ampel-Score steigt (+11 → +23)",
+     "Ampel-Score steigt (+11 → +25)",
      "Nachrichten überwiegend positiv (1:0)"
     ],
     "news_pos": 1,
     "news_neg": 0
    },
-   "roh": 27.22,
+   "roh": 28.47,
    "news": [
     {
      "wert": 1.0,
@@ -352,7 +352,7 @@
    "name": "Allianz",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 18.91,
+   "score": 22.71,
    "kurs": 467.5,
    "tag": 0.0071,
    "waehrung": "€",
@@ -471,11 +471,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": 0.0,
+     "punkte": 1.25,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
-       "punkte": 0.0
+       "text": "Welt-News: 1 positive / 0 negative Meldungen",
+       "punkte": 1.25
       }
      ]
     }
@@ -502,7 +502,7 @@
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": 27.18,
+   "roh": 28.43,
    "news": []
   },
   {
@@ -510,7 +510,7 @@
    "name": "Rheinmetall",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 12.56,
+   "score": 12.22,
    "kurs": 800.2,
    "tag": 0.0455,
    "waehrung": "€",
@@ -637,11 +637,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": 0.0,
+     "punkte": 1.25,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
-       "punkte": 0.0
+       "text": "Welt-News: 1 positive / 0 negative Meldungen",
+       "punkte": 1.25
       }
      ]
     }
@@ -651,7 +651,7 @@
     "themen": [
      {
       "name": "Kursbewegung",
-      "n": 1,
+      "n": 2,
       "wert": 1.0,
       "titel": "European Stock Indexes Rise as Tech Rally Extends - The Wall Street Journal",
       "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo"
@@ -665,7 +665,7 @@
      },
      {
       "name": "Sonstiges",
-      "n": 8,
+      "n": 7,
       "wert": 1.0,
       "titel": "Rüstungsausgaben in der EU: Kaum Wachstum, aber steigende Schulden - FAZ",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGFsMVYwal9Pa1BUMU9rZGliZGhDLXdwbzVzMjB2c3dLUEVPNlZxcXVndDFCVUUzZXZnN3dvWXVZOGdXa1N2djhUWS1wT3FpbVNockhJdThST2dwUjlVTlpNQkxEcXRpMVJDUXgzdlJjM2FlNVB6UDZZcmpOT3RBNnZxWDh6a3pETjNUQ2p4RElZc0c2YldySDRaNG10WUZKSXBaYXRpWlVRRjM4TS11MG9iWE1yRm02RXE5X2FnbHk4QQ?oc=5"
@@ -678,13 +678,13 @@
     "gruende": [
      "Kurs unter der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
-     "Ampel-Score steigt (+3 → +13)",
+     "Ampel-Score steigt (+7 → +12)",
      "Nachrichten überwiegend positiv (2:0)"
     ],
     "news_pos": 2,
     "news_neg": 0
    },
-   "roh": 10.41,
+   "roh": 11.66,
    "news": [
     {
      "wert": 1.0,
@@ -703,7 +703,7 @@
    "name": "Nvidia",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 10.96,
+   "score": 11.16,
    "kurs": 138.81,
    "tag": -0.0781,
    "waehrung": "$",
@@ -830,11 +830,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": 0.0,
+     "punkte": 1.25,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
-       "punkte": 0.0
+       "text": "Welt-News: 1 positive / 0 negative Meldungen",
+       "punkte": 1.25
       }
      ]
     }
@@ -887,14 +887,14 @@
     "themen": [
      {
       "name": "Recht & Behörden",
-      "n": 6,
+      "n": 5,
       "wert": -1.0,
       "titel": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5"
      },
      {
       "name": "Management",
-      "n": 3,
+      "n": 4,
       "wert": -1.0,
       "titel": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show - CNBC",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQThhRVlNVjZBa2xWUmtmcURoQVdwcXhhWE5STW9lTzNRR2p1c3NIUW8yS1h0Ui1TRzFFNVFnNWhUQnZ0RGNlQjVvZDNNcndjdXBJRzhtT1U5akN5c0NpaTQ3Ykc2eXFBajNoMkNxS1lPbmVoZ0JDUTEtcWZSQTBtaEREbS1HamhEb1BGanVtME1hM1lMWFJTMjdMbWExandwNVRHM0Fmc9IBrAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh?oc=5"
@@ -903,22 +903,22 @@
       "name": "Produkte & Technik",
       "n": 8,
       "wert": 0.0,
-      "titel": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5"
+      "titel": "Asian shares trade mixed as caution sets in over AI-related shares - Associated Press",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html"
      },
      {
       "name": "Kursbewegung",
-      "n": 1,
+      "n": 2,
       "wert": 1.0,
       "titel": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress - CNBC",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5"
      },
      {
-      "name": "Sonstiges",
-      "n": 8,
+      "name": "Zahlen & Prognose",
+      "n": 1,
       "wert": 0.0,
-      "titel": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes - The Wall Street Journal",
-      "link": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?siteid=yhoof2&yptr=yahoo"
+      "titel": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0N3N25hVnk0SS1iNnNvYWdCbkdYeTRDTmt2M2Ewd1hOV1poXzNxcXdCU1NsQXRxTVdIQkJ6cm8xcVdMVl9WTjI4d2Q1dk0xQnFuRmc5dzM5ODgyZ1JlMi0zSU1aLXgzbkU4b2o4WTY5T055ay1TeVRIaW04WjVCMlZnQ2JSSlY0bW9mRm1MemE3SndkRG1KbUZrczhEQUlFeVNMMmFuTWpzR2FSSHBPQmlsaTFQODhaTVBtTkZ6NXZkZkww?oc=5"
      }
     ],
     "einordnung": "Negative Nachrichtenlage und fallender Kurs (Kurs 5 Tage: -7.6%): die Meldungen schlagen auf den Kurs durch.",
@@ -934,17 +934,17 @@
     "news_pos": 1,
     "news_neg": 2
    },
-   "roh": 10.14,
+   "roh": 11.39,
    "news": [
-    {
-     "wert": -1.0,
-     "titel": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show - CNBC",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQThhRVlNVjZBa2xWUmtmcURoQVdwcXhhWE5STW9lTzNRR2p1c3NIUW8yS1h0Ui1TRzFFNVFnNWhUQnZ0RGNlQjVvZDNNcndjdXBJRzhtT1U5akN5c0NpaTQ3Ykc2eXFBajNoMkNxS1lPbmVoZ0JDUTEtcWZSQTBtaEREbS1HamhEb1BGanVtME1hM1lMWFJTMjdMbWExandwNVRHM0Fmc9IBrAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh?oc=5"
-    },
     {
      "wert": -1.0,
      "titel": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says - CNBC",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5"
+    },
+    {
+     "wert": -1.0,
+     "titel": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show - CNBC",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQThhRVlNVjZBa2xWUmtmcURoQVdwcXhhWE5STW9lTzNRR2p1c3NIUW8yS1h0Ui1TRzFFNVFnNWhUQnZ0RGNlQjVvZDNNcndjdXBJRzhtT1U5akN5c0NpaTQ3Ykc2eXFBajNoMkNxS1lPbmVoZ0JDUTEtcWZSQTBtaEREbS1HamhEb1BGanVtME1hM1lMWFJTMjdMbWExandwNVRHM0Fmc9IBrAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh?oc=5"
     },
     {
      "wert": 1.0,
@@ -958,7 +958,7 @@
    "name": "Red Cat Holdings",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 0.02,
+   "score": 1.21,
    "kurs": 2.36,
    "tag": -0.0781,
    "waehrung": "$",
@@ -1073,11 +1073,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": 0.0,
+     "punkte": 1.47,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
-       "punkte": 0.0
+       "text": "Welt-News: 1 positive / 0 negative Meldungen",
+       "punkte": 1.47
       }
      ]
     }
@@ -1105,7 +1105,7 @@
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": 1.56,
+   "roh": 3.03,
    "news": []
   },
   {
@@ -1113,7 +1113,7 @@
    "name": "Riot Platforms",
    "signal": "GRAU",
    "text": "Halten",
-   "score": -10.46,
+   "score": -10.92,
    "kurs": 18.63,
    "tag": -0.0872,
    "waehrung": "$",
@@ -1194,7 +1194,7 @@
      "punkte": -15.0,
      "gruende": [
       {
-       "text": "Firmen-News: 0 positive / 9 negative Meldungen",
+       "text": "Firmen-News: 0 positive / 8 negative Meldungen",
        "punkte": -15.0
       }
      ]
@@ -1232,11 +1232,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": 0.0,
+     "punkte": 1.25,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
-       "punkte": 0.0
+       "text": "Welt-News: 1 positive / 0 negative Meldungen",
+       "punkte": 1.25
       }
      ]
     }
@@ -1268,13 +1268,13 @@
      "Kurs über der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
      "Kurs 1 Monat +21%",
-     "Ampel-Score sinkt (+4 → -10)",
-     "Nachrichten überwiegend negativ (0:9)"
+     "Ampel-Score sinkt (+6 → -11)",
+     "Nachrichten überwiegend negativ (0:8)"
     ],
     "news_pos": 0,
-    "news_neg": 9
+    "news_neg": 8
    },
-   "roh": -12.8,
+   "roh": -11.55,
    "news": [
     {
      "wert": -1.0,
@@ -1303,8 +1303,8 @@
     },
     {
      "wert": -1.0,
-     "titel": "Bitcoin-Kurs aktuell: BTC fällt weiter – Kurs crasht unter 55.000-Dollar-Marke - WirtschaftsWoche",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU3UyZzdnTVdMZ0VuRU00b3dMZ3dVQUlLemdWdFlxMGlFY2s4dko0QW5KWk1jN1JTUWpGSzBreWM1b3BPV2ZyM0tNdHpKUWpldDltcDZPS0padGdPOVFfYTZad1lWV3dGSlhEaW0yeFpDLUJQVjQyb2xJdUc5TXlkM1VWLVYzS2V6WTdRcW5TN0lPUUdDbHplOVRXbTcxc3N3UEdCNUlxTjFsYjBsd0l4Rm5uZEZvVkdPTjR6MnJ4eVpTV3hv?oc=5"
+     "titel": "Bitcoin fällt weiter – Kurs stürzt unter die 53.000 Dollar-Marke - WirtschaftsWoche",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLWFIam1vb3VtR0d0bGQyS2M0YVJxOVBsM2lZVGtDd2JSamVlQ1RnYmZTaHcyWEpHTVZnb043SkhKQ3k5LWtmQmdGZy1lRTZkQ2hKTzNfcG0tSDdfWmREakxtX0tZaU9SdHpLNUFyWHJYU0hSRVVNZ3pMb1lIY005QnlxSVVIOVliTlZ6NXFUZEJqSVpKdnh4WFNDTUh1VHFZVmdvZUxqamZLM1YyXzNWRFhJb1E0WjVHM19UcEFzeWFFZHNO?oc=5"
     }
    ]
   },
@@ -1313,7 +1313,7 @@
    "name": "Intel",
    "signal": "ROT",
    "text": "Verkaufen",
-   "score": -24.06,
+   "score": -22.9,
    "kurs": 58.51,
    "tag": -0.0722,
    "waehrung": "$",
@@ -1436,11 +1436,11 @@
     {
      "key": "news_welt",
      "name": "Welt-News/Makro",
-     "punkte": 0.0,
+     "punkte": 1.25,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
-       "punkte": 0.0
+       "text": "Welt-News: 1 positive / 0 negative Meldungen",
+       "punkte": 1.25
       }
      ]
     }
@@ -1471,12 +1471,12 @@
     "gruende": [
      "Kurs unter der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
-     "Ampel-Score steigt (-31 → -24)"
+     "Ampel-Score steigt (-29 → -23)"
     ],
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": -22.34,
+   "roh": -21.09,
    "news": []
   }
  ]
