@@ -1,5 +1,25 @@
 [
 {
+"zeit": "2026-12-07T16:37:34.493430+00:00",
+"ticker": "NVDA",
+"name": "Nvidia",
+"stufe": "mittel",
+"kat": "Geschäftsrisiko",
+"titel": "Jensen Huang said 'I don't recall' 138 times during closed-door testimony - CNBC",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUGlCQm5QMUVlTnV0UjAyX2J4V2xRRXRDZjFjVVZVenliV2lVbmd6X281VlNGVmljY0VVRmVldFgybzloVlgzTFlrbktiUjlCdTdLUy1IUjBTb2RiTjd1Mm1SMDQ3MnI4cGk2NlZjc0cwbHdPVFFaLUZieHB2U05TUm4tc3RQNEExUFY5bGg5c2lVQUFyMGs0TEUxVlBTRWlBWGY4TDF0UEdFRktNbmpUTGlVRQ?oc=5",
+"tag": -0.05885741886492457
+},
+{
+"zeit": "2026-12-07T16:37:32.642272+00:00",
+"ticker": "RCAT",
+"name": "Red Cat Holdings",
+"stufe": "mittel",
+"kat": "Kurssturz",
+"titel": "Red Cat Holdings verliert heute -8.7%",
+"link": "https://finance.yahoo.com/quote/RCAT",
+"tag": -0.08686437831291971
+},
+{
 "zeit": "2026-12-07T14:37:33.333079+00:00",
 "ticker": "NVDA",
 "name": "Nvidia",
