@@ -1,5 +1,15 @@
 [
 {
+"zeit": "2026-12-11T21:07:33.248943+00:00",
+"ticker": "RIOT",
+"name": "Riot Platforms",
+"stufe": "mittel",
+"kat": "Kurssturz",
+"titel": "Riot Platforms verliert heute -7.5%",
+"link": "https://finance.yahoo.com/quote/RIOT",
+"tag": -0.07523864080683096
+},
+{
 "zeit": "2026-12-11T11:07:39.455718+00:00",
 "ticker": "NVDA",
 "name": "Nvidia",
