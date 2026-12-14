@@ -1,5 +1,15 @@
 [
 {
+"zeit": "2026-12-14T17:07:31.257283+00:00",
+"ticker": "RCAT",
+"name": "Red Cat Holdings",
+"stufe": "mittel",
+"kat": "Kurssturz",
+"titel": "Red Cat Holdings verliert heute -7.7%",
+"link": "https://finance.yahoo.com/quote/RCAT",
+"tag": -0.07655501109673124
+},
+{
 "zeit": "2026-12-14T11:07:35.781078+00:00",
 "ticker": "NVDA",
 "name": "Nvidia",
