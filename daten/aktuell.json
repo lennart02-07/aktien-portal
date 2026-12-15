@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T21:21:15+00:00",
+ "stand": "2026-12-15T06:31:14+00:00",
  "welt": {
   "score": -0.5,
   "gruende": [
@@ -12,7 +12,7 @@
    "name": "Carvana",
    "signal": "GRÜN",
    "text": "Kaufen",
-   "score": 24.96,
+   "score": 23.16,
    "kurs": 78.21,
    "tag": 0.0031,
    "waehrung": "$",
@@ -175,177 +175,11 @@
    "news": []
   },
   {
-   "ticker": "ALV.DE",
-   "name": "Allianz",
-   "signal": "GRAU",
-   "text": "Halten",
-   "score": 23.69,
-   "kurs": 453.3,
-   "tag": 0.0031,
-   "waehrung": "€",
-   "abdeckung": 1.0,
-   "faktoren": [
-    {
-     "key": "technik",
-     "name": "Technik/Trend",
-     "punkte": 16.43,
-     "gruende": [
-      {
-       "text": "Kurs über 50-Tage-Linie",
-       "punkte": 6.25
-      },
-      {
-       "text": "Kurs über 200-Tage-Linie",
-       "punkte": 6.25
-      },
-      {
-       "text": "Aufwärtstrend (Golden Cross)",
-       "punkte": 3.75
-      },
-      {
-       "text": "RSI 48 neutral",
-       "punkte": 0.0
-      },
-      {
-       "text": "Momentum 3 Monate +0%",
-       "punkte": 0.18
-      }
-     ]
-    },
-    {
-     "key": "bewertung",
-     "name": "Bewertung",
-     "punkte": 2.36,
-     "gruende": [
-      {
-       "text": "KGV 14 (günstig)",
-       "punkte": 3.79
-      },
-      {
-       "text": "PEG 1.9 (Preis fürs Wachstum)",
-       "punkte": -1.73
-      },
-      {
-       "text": "Analysten-Kursziel +1% zum Kurs",
-       "punkte": 0.3
-      }
-     ]
-    },
-    {
-     "key": "fundamental",
-     "name": "Fundamentaldaten",
-     "punkte": 4.5,
-     "gruende": [
-      {
-       "text": "Umsatzwachstum +8%",
-       "punkte": 2.05
-      },
-      {
-       "text": "Gewinnwachstum +0%",
-       "punkte": 0.03
-      },
-      {
-       "text": "Nettomarge 10%",
-       "punkte": 0.54
-      },
-      {
-       "text": "Eigenkapitalrendite 19%",
-       "punkte": 1.88
-      }
-     ]
-    },
-    {
-     "key": "news_firma",
-     "name": "Firmen-/Nischen-News",
-     "punkte": 0.0,
-     "gruende": [
-      {
-       "text": "Firmen-News: 3 Meldungen, neutral",
-       "punkte": 0.0
-      }
-     ]
-    },
-    {
-     "key": "analysten",
-     "name": "Analysten",
-     "punkte": 0.31,
-     "gruende": [
-      {
-       "text": "17 Analysten raten im Schnitt: Halten (2.9)",
-       "punkte": 0.31
-      }
-     ]
-    },
-    {
-     "key": "risiko",
-     "name": "Risiko",
-     "punkte": 1.82,
-     "gruende": [
-      {
-       "text": "Schwankung 22% p.a. (niedrig)",
-       "punkte": 1.12
-      },
-      {
-       "text": "-5% unter 52-Wochen-Hoch",
-       "punkte": 0.0
-      },
-      {
-       "text": "Beta 0.6",
-       "punkte": 0.7
-      }
-     ]
-    },
-    {
-     "key": "news_welt",
-     "name": "Welt-News/Makro",
-     "punkte": -2.5,
-     "gruende": [
-      {
-       "text": "Welt-News: 1 positive / 3 negative Meldungen",
-       "punkte": -2.5
-      }
-     ]
-    }
-   ],
-   "warnungen": [],
-   "lage": {
-    "themen": [
-     {
-      "name": "Produkte & Technik",
-      "n": 1,
-      "wert": 0.0,
-      "titel": "Watch Stocks Selloff and the AI Trade: Fed to Hike Rates Three Times in 2027, Allianz CIO Says - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc295UUQ2bmZtZVlMUS1kM0lmaFJDQThXVFVzRXFmN2lJTExaWjhkQVJyYlNoSXk2TmUyN1pTdjZCX3k2cURXZWl3VmhLNlU5bTV6SzFFRXlDYTl3Qmw1VW50RDB3ZWx0ZG9QRjhlYjVIX3ZJb3BJWU1QazBRMHpWb3VKYVlhMWZjWWtDY1A2XzRfalB2RmpzYV8zWk5OSjBSbnRjSTVKZFJRXzJDbEE?oc=5"
-     },
-     {
-      "name": "Sonstiges",
-      "n": 2,
-      "wert": 0.0,
-      "titel": "Financial Services Roundup: Market Talk - The Wall Street Journal",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-663d88fb?siteid=yhoof2&yptr=yahoo"
-     }
-    ],
-    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: -3.9%), aus den News kommt kein klarer Impuls.",
-    "tendenz": "seitwärts",
-    "sicherheit": "gering",
-    "punkte": 1.0,
-    "gruende": [
-     "Kurs über der 50-Tage-Linie",
-     "langfristiger Aufwärtstrend",
-     "Kurs 1 Monat -5%"
-    ],
-    "news_pos": 0,
-    "news_neg": 0
-   },
-   "roh": 22.93,
-   "news": []
-  },
-  {
    "ticker": "NVDA",
    "name": "Nvidia",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 14.18,
+   "score": 16.76,
    "kurs": 123.62,
    "tag": -0.0307,
    "waehrung": "$",
@@ -501,48 +335,49 @@
     "themen": [
      {
       "name": "Produkte & Technik",
-      "n": 11,
+      "n": 5,
       "wert": 0.0,
-      "titel": "Wall Street falls with chip stocks; AI concerns linger - Reuters",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+      "titel": "Bitkom-Studie: Fast fünf Jahre für ein neues Rechenzentrum - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQanlOS2J4aFk1WlFDYWVnckF3cWdkb29BakpQeXo1dWFUY0x1ZkE5Rk91NjFDOHhjVnlGaDRFdmFHSHdkQnF6ZklkZ05OOE1oYmFyZ2RKODBZOHkxbDVvUmM5OXVwV0JORGVtQjJEZ2F2SDNDc05fWWR6T3F6YTRFYkhiOVYtVUpEZHF6aVlzekpEaXNpSGE2d1hUeWExd2FubUYwUnNIRnE1LS1RWFh0TGRUUFQwTnloZnN6VDNDeWoyWmZyd3B3U2tn?oc=5"
+     },
+     {
+      "name": "Analysten & Kursziele",
+      "n": 1,
+      "wert": 1.0,
+      "titel": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips - The Wall Street Journal",
+      "link": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?siteid=yhoof2&yptr=yahoo"
      },
      {
       "name": "Recht & Behörden",
-      "n": 4,
+      "n": 2,
       "wert": 0.0,
-      "titel": "Nvidia-Affäre: Warum Chinas KI-Branche immer weiter zurückfällt - FAZ",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHZMYVliWnVaeDN2QnYzR3ZvcTBQQ3dGWWw3N1FLdFlRb09IRGhrcUpmTDBpVmdRLTJfMFBiRy11dzgta3Y0cUhOZmVPR1FIMTVGOUlySl85TkRleG5WSzk3UExvclQyVlZqdjVKd3hRUXZIdGF1RTYybXMtbmhPVWhtZmVJRkpaUWlYT05nNWsxdWg4NzR1cUhCcjA3LUhjQ1FKelpJUDJ6WHprNTZHOE03UFpucG1tb0pJdFg3dmt6SGJiNk1iNU1QUQ?oc=5"
+      "titel": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say - Reuters",
+      "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
      },
      {
       "name": "Zahlen & Prognose",
-      "n": 4,
-      "wert": 0.0,
-      "titel": "Nvidia-Absturz und die KI-Gewinner: Wer von den Turbulenzen profitiert - FAZ",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYWh0SFZiVUhuTVlOZ1VEUktHTGVXakxzWkZNRDVTTk90MUdvSVdYa2VXMVVqbENVOVJQSmNUNmxtMTdkWVZTOXhuSTBSYkxwS2txYnBSY0FZbjhTRHA2cWY2ejNBb0ZhUDJNckRhajBfNmc2OFI5RUJ1cHZ5TzlZVzRxTzJPTFhXVjRVdEpIb0VubzlSdThkX1FPMDRkd01Ra05ON29FNnM5X0l2TV9lcHBXT1ZSc3dPc0xZMmFZNWs2RW5uVldVMVBwWnJwX1JDN3FzbkoxNGNUN1hRd1JhNzg1eVhMdG9DanJxeEVqZno?oc=5"
-     },
-     {
-      "name": "Management",
       "n": 2,
       "wert": 0.0,
-      "titel": "Chinese CEO charged with conspiracy to divert Nvidia tech to China - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5"
+      "titel": "Nvidia legt Quartalsbericht in letzter Sekunde vor: Wie das bei Investoren in der Vergangenheit ankam - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPR2ZkTnBwUmZnMDBUeG9CdEZMVjRhOEFCRGh5Z1FMWWN3LVJQRmdJZHlFTkZnb2k1U2RwTkZJM1ZNT0sxaTlSSk5XUFhob2M4ZkJ2QWtWdmotMEhYVFljWWE4Mkp6MkMyVGhXZkwwTEcwWFoxZFFoV2ppNHF2M3dUakVIT3kyN0pIVGZnUE9YOVFUSVYzcllUMFF4eFRjd0pzYmRXZUFlMlFkdjZLaksxTDNVTnh4SWR5MjFDWXl3SjlScDJ5SjQ2ZWkyajB1SE04NlBSUW01R0VBaEtzWjBUc2hWR29RWGwyWTlFUFZLN29qSGVuZkY5d1pn?oc=5"
      },
      {
-      "name": "Kursbewegung",
-      "n": 1,
+      "name": "Sonstiges",
+      "n": 4,
       "wert": 0.0,
-      "titel": "Stocks pull back, euro extends decline  - Reuters",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html"
+      "titel": "See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago - The Wall Street Journal",
+      "link": "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d?siteid=yhoof2&yptr=yahoo"
      }
     ],
     "einordnung": "Überwiegend gute Nachrichten, der Kurs reagiert aber kaum (Kurs 5 Tage: -5.5%). Entweder Skepsis am Markt oder der Rückenwind kommt noch.",
-    "tendenz": "fallend",
+    "tendenz": "seitwärts",
     "sicherheit": "gering",
-    "punkte": -2.5,
+    "punkte": -1.5,
     "gruende": [
      "Kurs unter der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
      "Kurs 1 Monat -25%",
+     "Ampel-Score steigt (+12 → +17)",
      "Nachrichten überwiegend positiv (1:0)"
     ],
     "news_pos": 1,
@@ -552,8 +387,361 @@
    "news": [
     {
      "wert": 1.0,
-     "titel": "Nvidia prioritized growth over governance. Now it's paying the price - CNBC",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFFOMXdJUjM2S19TOVZpSEx1c1R2SjdJUDFDYjlpdFQzcWkyNE1qUVp5dW1rU05UeEdvQUwyd2htc0hONmc2SjhEY2hyOGxZWldvX05mNGdDWXdXQTI4dHh4bFRaY3V3WVpmdEFhRVEycFZUQ1psb1dOUGI5dGhMdExB0gGHAUFVX3lxTE9IMjJ2TFdSc1NVNWtvZV8yLWNuOWZMTEgyM3k2RDVhMS1tM3dUa3ZmNUExdlZzcGFHTUoyUWlnU1lDSlZyWXpWc1NRS0gzZDBKQ3lIUDFFRVVPVy1kb3FBc1lrLXh1elpaaXgzYmNwZF9VUmVvV1Qya19IZV9URThHR0UtSzJKSQ?oc=5"
+     "titel": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips - The Wall Street Journal",
+     "link": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?siteid=yhoof2&yptr=yahoo"
+    }
+   ]
+  },
+  {
+   "ticker": "ALV.DE",
+   "name": "Allianz",
+   "signal": "GRAU",
+   "text": "Halten",
+   "score": 12.31,
+   "kurs": null,
+   "tag": null,
+   "waehrung": "€",
+   "abdeckung": 1.0,
+   "faktoren": [
+    {
+     "key": "technik",
+     "name": "Technik/Trend",
+     "punkte": -11.25,
+     "gruende": [
+      {
+       "text": "Kurs unter 50-Tage-Linie",
+       "punkte": -6.25
+      },
+      {
+       "text": "Kurs unter 200-Tage-Linie",
+       "punkte": -6.25
+      },
+      {
+       "text": "Abwärtstrend (Death Cross)",
+       "punkte": -3.75
+      },
+      {
+       "text": "RSI nan neutral",
+       "punkte": 0.0
+      },
+      {
+       "text": "Momentum 3 Monate +nan%",
+       "punkte": 5.0
+      }
+     ]
+    },
+    {
+     "key": "bewertung",
+     "name": "Bewertung",
+     "punkte": 2.36,
+     "gruende": [
+      {
+       "text": "KGV 14 (günstig)",
+       "punkte": 3.79
+      },
+      {
+       "text": "PEG 1.9 (Preis fürs Wachstum)",
+       "punkte": -1.73
+      },
+      {
+       "text": "Analysten-Kursziel +1% zum Kurs",
+       "punkte": 0.3
+      }
+     ]
+    },
+    {
+     "key": "fundamental",
+     "name": "Fundamentaldaten",
+     "punkte": 4.5,
+     "gruende": [
+      {
+       "text": "Umsatzwachstum +8%",
+       "punkte": 2.05
+      },
+      {
+       "text": "Gewinnwachstum +0%",
+       "punkte": 0.03
+      },
+      {
+       "text": "Nettomarge 10%",
+       "punkte": 0.54
+      },
+      {
+       "text": "Eigenkapitalrendite 19%",
+       "punkte": 1.88
+      }
+     ]
+    },
+    {
+     "key": "news_firma",
+     "name": "Firmen-/Nischen-News",
+     "punkte": 0.0,
+     "gruende": [
+      {
+       "text": "Firmen-News: 3 Meldungen, neutral",
+       "punkte": 0.0
+      }
+     ]
+    },
+    {
+     "key": "analysten",
+     "name": "Analysten",
+     "punkte": 0.31,
+     "gruende": [
+      {
+       "text": "17 Analysten raten im Schnitt: Halten (2.9)",
+       "punkte": 0.31
+      }
+     ]
+    },
+    {
+     "key": "risiko",
+     "name": "Risiko",
+     "punkte": 1.8,
+     "gruende": [
+      {
+       "text": "Schwankung 22% p.a. (niedrig)",
+       "punkte": 1.1
+      },
+      {
+       "text": "nan% unter 52-Wochen-Hoch",
+       "punkte": 0.0
+      },
+      {
+       "text": "Beta 0.6",
+       "punkte": 0.7
+      }
+     ]
+    },
+    {
+     "key": "news_welt",
+     "name": "Welt-News/Makro",
+     "punkte": -2.5,
+     "gruende": [
+      {
+       "text": "Welt-News: 1 positive / 3 negative Meldungen",
+       "punkte": -2.5
+      }
+     ]
+    }
+   ],
+   "warnungen": [],
+   "lage": {
+    "themen": [
+     {
+      "name": "Produkte & Technik",
+      "n": 1,
+      "wert": 0.0,
+      "titel": "Watch Stocks Selloff and the AI Trade: Fed to Hike Rates Three Times in 2027, Allianz CIO Says - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc295UUQ2bmZtZVlMUS1kM0lmaFJDQThXVFVzRXFmN2lJTExaWjhkQVJyYlNoSXk2TmUyN1pTdjZCX3k2cURXZWl3VmhLNlU5bTV6SzFFRXlDYTl3Qmw1VW50RDB3ZWx0ZG9QRjhlYjVIX3ZJb3BJWU1QazBRMHpWb3VKYVlhMWZjWWtDY1A2XzRfalB2RmpzYV8zWk5OSjBSbnRjSTVKZFJRXzJDbEE?oc=5"
+     },
+     {
+      "name": "Sonstiges",
+      "n": 2,
+      "wert": 0.0,
+      "titel": "Financial Services Roundup: Market Talk - The Wall Street Journal",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-663d88fb?siteid=yhoof2&yptr=yahoo"
+     }
+    ],
+    "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +nan%), aus den News kommt kein klarer Impuls.",
+    "tendenz": "fallend",
+    "sicherheit": "mittel",
+    "punkte": -3.0,
+    "gruende": [
+     "Kurs unter der 50-Tage-Linie",
+     "langfristiger Abwärtstrend",
+     "Ampel-Score sinkt (+24 → +12)"
+    ],
+    "news_pos": 0,
+    "news_neg": 0
+   },
+   "roh": -4.78,
+   "news": []
+  },
+  {
+   "ticker": "RHM.DE",
+   "name": "Rheinmetall",
+   "signal": "GRAU",
+   "text": "Halten",
+   "score": 10.36,
+   "kurs": null,
+   "tag": null,
+   "waehrung": "€",
+   "abdeckung": 1.0,
+   "faktoren": [
+    {
+     "key": "technik",
+     "name": "Technik/Trend",
+     "punkte": -11.25,
+     "gruende": [
+      {
+       "text": "Kurs unter 50-Tage-Linie",
+       "punkte": -6.25
+      },
+      {
+       "text": "Kurs unter 200-Tage-Linie",
+       "punkte": -6.25
+      },
+      {
+       "text": "Abwärtstrend (Death Cross)",
+       "punkte": -3.75
+      },
+      {
+       "text": "RSI nan neutral",
+       "punkte": 0.0
+      },
+      {
+       "text": "Momentum 3 Monate +nan%",
+       "punkte": 5.0
+      }
+     ]
+    },
+    {
+     "key": "bewertung",
+     "name": "Bewertung",
+     "punkte": 11.55,
+     "gruende": [
+      {
+       "text": "KGV 17 (fair)",
+       "punkte": 2.57
+      },
+      {
+       "text": "PEG 1.0 (Preis fürs Wachstum)",
+       "punkte": 2.31
+      },
+      {
+       "text": "Analysten-Kursziel +43% zum Kurs",
+       "punkte": 6.67
+      }
+     ]
+    },
+    {
+     "key": "fundamental",
+     "name": "Fundamentaldaten",
+     "punkte": 11.31,
+     "gruende": [
+      {
+       "text": "Umsatzwachstum +36%",
+       "punkte": 3.33
+      },
+      {
+       "text": "Gewinnwachstum +93%",
+       "punkte": 3.33
+      },
+      {
+       "text": "Nettomarge 7%",
+       "punkte": -0.2
+      },
+      {
+       "text": "Eigenkapitalrendite 27%",
+       "punkte": 2.23
+      },
+      {
+       "text": "Verschuldung 57% des Eigenkapitals",
+       "punkte": 0.95
+      },
+      {
+       "text": "Free Cashflow positiv",
+       "punkte": 1.67
+      }
+     ]
+    },
+    {
+     "key": "news_firma",
+     "name": "Firmen-/Nischen-News",
+     "punkte": 3.75,
+     "gruende": [
+      {
+       "text": "Firmen-News: 1 positive / 0 negative Meldungen",
+       "punkte": 3.75
+      }
+     ]
+    },
+    {
+     "key": "analysten",
+     "name": "Analysten",
+     "punkte": 6.3,
+     "gruende": [
+      {
+       "text": "22 Analysten raten im Schnitt: Kaufen (1.8)",
+       "punkte": 6.3
+      }
+     ]
+    },
+    {
+     "key": "risiko",
+     "name": "Risiko",
+     "punkte": -2.56,
+     "gruende": [
+      {
+       "text": "Schwankung 53% p.a. (hoch)",
+       "punkte": -3.26
+      },
+      {
+       "text": "nan% unter 52-Wochen-Hoch",
+       "punkte": 0.0
+      },
+      {
+       "text": "Beta 0.5",
+       "punkte": 0.7
+      }
+     ]
+    },
+    {
+     "key": "news_welt",
+     "name": "Welt-News/Makro",
+     "punkte": -2.5,
+     "gruende": [
+      {
+       "text": "Welt-News: 1 positive / 3 negative Meldungen",
+       "punkte": -2.5
+      }
+     ]
+    }
+   ],
+   "warnungen": [],
+   "lage": {
+    "themen": [
+     {
+      "name": "Kursbewegung",
+      "n": 3,
+      "wert": 1.0,
+      "titel": "European Stock Indexes Rise as Tech Rally Extends - The Wall Street Journal",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo"
+     },
+     {
+      "name": "Aufträge & Deals",
+      "n": 2,
+      "wert": 0.0,
+      "titel": "Arms Maker Rheinmetall Slashes Midterm Forecasts After Order Setbacks - The Wall Street Journal",
+      "link": "https://www.wsj.com/business/earnings/arms-maker-rheinmetall-slashes-midterm-forecasts-after-order-setbacks-6f24dfad?siteid=yhoof2&yptr=yahoo"
+     },
+     {
+      "name": "Sonstiges",
+      "n": 3,
+      "wert": 0.0,
+      "titel": "Auto & Transport Roundup: Market Talk - The Wall Street Journal",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-699c49f1?siteid=yhoof2&yptr=yahoo"
+     }
+    ],
+    "einordnung": "Gute Nachrichten und steigender Kurs (Kurs 5 Tage: +nan%): Meldungen und Markt zeigen in dieselbe Richtung.",
+    "tendenz": "seitwärts",
+    "sicherheit": "gering",
+    "punkte": -1.5,
+    "gruende": [
+     "Kurs unter der 50-Tage-Linie",
+     "langfristiger Abwärtstrend",
+     "Nachrichten überwiegend positiv (1:0)"
+    ],
+    "news_pos": 1,
+    "news_neg": 0
+   },
+   "roh": 16.6,
+   "news": [
+    {
+     "wert": 1.0,
+     "titel": "European Stock Indexes Rise as Tech Rally Extends - The Wall Street Journal",
+     "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo"
     }
    ]
   },
@@ -562,7 +750,7 @@
    "name": "Take-Two Interactive",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 12.14,
+   "score": 6.06,
    "kurs": 210.15,
    "tag": -0.094,
    "waehrung": "$",
@@ -598,11 +786,11 @@
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 12.44,
+     "punkte": 12.4,
      "gruende": [
       {
        "text": "KGV 20 (fair)",
-       "punkte": 2.44
+       "punkte": 2.4
       },
       {
        "text": "Analysten-Kursziel +38% zum Kurs",
@@ -707,6 +895,13 @@
       "wert": 1.0,
       "titel": "Take-Two Interactive Software Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUFJFRWVfblZoOFZiTEJKeFdLRVdBaEtsTmI1S1RrSjdfOERXY1c1V1RRWlBVS255TmhDbzVReE9YXzJsYzFLdm1QUmxBNmJJS0wzeHNxS2lMSlpEdUJqX3pDdHJFUFBoQ0RobUFIOE5ZaGZzTVZKdkdKQVM1WlRSa0FFMEcyR3BsWVNmUjY1aVJjM0NULVlzVS1CRUlrNkdieE1CNGQwam10RWFmbXROZnB6MWViUmpHenNmTXFfTm1TR0R6MjdwUWxDX0NJeF9RbVRLdHV4SGFad1gtV2paMmF5ZUl3V3VyX2tMMFVhMndDOWNHTHc?oc=5"
+     },
+     {
+      "name": "Kursbewegung",
+      "n": 1,
+      "wert": 0.0,
+      "titel": "Stocks to Watch Recap: AstraZeneca, Anthropic, Meta Platforms - The Wall Street Journal",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/stocks-to-watch-astrazeneca-anthropic-trump-media-1SKwTnD3TpFxFVZfGSpW?siteid=yhoof2&yptr=yahoo"
      }
     ],
     "einordnung": "Überwiegend gute Nachrichten, der Kurs reagiert aber kaum (Kurs 5 Tage: -9.4%). Entweder Skepsis am Markt oder der Rückenwind kommt noch.",
@@ -717,13 +912,13 @@
      "Kurs unter der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
      "Kurs 1 Monat -7%",
-     "Ampel-Score sinkt (+24 → +12)",
+     "Ampel-Score sinkt (+24 → +6)",
      "Nachrichten überwiegend positiv (1:0)"
     ],
     "news_pos": 1,
     "news_neg": 0
    },
-   "roh": -2.96,
+   "roh": -2.99,
    "news": [
     {
      "wert": 1.0,
@@ -733,203 +928,11 @@
    ]
   },
   {
-   "ticker": "RHM.DE",
-   "name": "Rheinmetall",
-   "signal": "GRAU",
-   "text": "Halten",
-   "score": 6.22,
-   "kurs": 801.4,
-   "tag": -0.0118,
-   "waehrung": "€",
-   "abdeckung": 1.0,
-   "faktoren": [
-    {
-     "key": "technik",
-     "name": "Technik/Trend",
-     "punkte": -21.25,
-     "gruende": [
-      {
-       "text": "Kurs unter 50-Tage-Linie",
-       "punkte": -6.25
-      },
-      {
-       "text": "Kurs unter 200-Tage-Linie",
-       "punkte": -6.25
-      },
-      {
-       "text": "Abwärtstrend (Death Cross)",
-       "punkte": -3.75
-      },
-      {
-       "text": "RSI 66 neutral",
-       "punkte": 0.0
-      },
-      {
-       "text": "Momentum 3 Monate -21%",
-       "punkte": -5.0
-      }
-     ]
-    },
-    {
-     "key": "bewertung",
-     "name": "Bewertung",
-     "punkte": 11.55,
-     "gruende": [
-      {
-       "text": "KGV 17 (fair)",
-       "punkte": 2.57
-      },
-      {
-       "text": "PEG 1.0 (Preis fürs Wachstum)",
-       "punkte": 2.31
-      },
-      {
-       "text": "Analysten-Kursziel +43% zum Kurs",
-       "punkte": 6.67
-      }
-     ]
-    },
-    {
-     "key": "fundamental",
-     "name": "Fundamentaldaten",
-     "punkte": 11.31,
-     "gruende": [
-      {
-       "text": "Umsatzwachstum +36%",
-       "punkte": 3.33
-      },
-      {
-       "text": "Gewinnwachstum +93%",
-       "punkte": 3.33
-      },
-      {
-       "text": "Nettomarge 7%",
-       "punkte": -0.2
-      },
-      {
-       "text": "Eigenkapitalrendite 27%",
-       "punkte": 2.23
-      },
-      {
-       "text": "Verschuldung 57% des Eigenkapitals",
-       "punkte": 0.95
-      },
-      {
-       "text": "Free Cashflow positiv",
-       "punkte": 1.67
-      }
-     ]
-    },
-    {
-     "key": "news_firma",
-     "name": "Firmen-/Nischen-News",
-     "punkte": 7.5,
-     "gruende": [
-      {
-       "text": "Firmen-News: 2 positive / 0 negative Meldungen",
-       "punkte": 7.5
-      }
-     ]
-    },
-    {
-     "key": "analysten",
-     "name": "Analysten",
-     "punkte": 6.3,
-     "gruende": [
-      {
-       "text": "22 Analysten raten im Schnitt: Kaufen (1.8)",
-       "punkte": 6.3
-      }
-     ]
-    },
-    {
-     "key": "risiko",
-     "name": "Risiko",
-     "punkte": -5.3,
-     "gruende": [
-      {
-       "text": "Schwankung 53% p.a. (hoch)",
-       "punkte": -3.2
-      },
-      {
-       "text": "-58% unter 52-Wochen-Hoch",
-       "punkte": -2.8
-      },
-      {
-       "text": "Beta 0.5",
-       "punkte": 0.7
-      }
-     ]
-    },
-    {
-     "key": "news_welt",
-     "name": "Welt-News/Makro",
-     "punkte": -2.5,
-     "gruende": [
-      {
-       "text": "Welt-News: 1 positive / 3 negative Meldungen",
-       "punkte": -2.5
-      }
-     ]
-    }
-   ],
-   "warnungen": [],
-   "lage": {
-    "themen": [
-     {
-      "name": "Kursbewegung",
-      "n": 5,
-      "wert": 1.0,
-      "titel": "European Stock Indexes Rise as Tech Rally Extends - The Wall Street Journal",
-      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo"
-     },
-     {
-      "name": "Aufträge & Deals",
-      "n": 2,
-      "wert": 0.0,
-      "titel": "Arms Maker Rheinmetall Slashes Midterm Forecasts After Order Setbacks - The Wall Street Journal",
-      "link": "https://www.wsj.com/business/earnings/arms-maker-rheinmetall-slashes-midterm-forecasts-after-order-setbacks-6f24dfad?siteid=yhoof2&yptr=yahoo"
-     },
-     {
-      "name": "Sonstiges",
-      "n": 3,
-      "wert": 0.0,
-      "titel": "Auto & Transport Roundup: Market Talk - The Wall Street Journal",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-699c49f1?siteid=yhoof2&yptr=yahoo"
-     }
-    ],
-    "einordnung": "Gute Nachrichten und steigender Kurs (Kurs 5 Tage: +3.0%): Meldungen und Markt zeigen in dieselbe Richtung.",
-    "tendenz": "seitwärts",
-    "sicherheit": "gering",
-    "punkte": -1.5,
-    "gruende": [
-     "Kurs unter der 50-Tage-Linie",
-     "langfristiger Abwärtstrend",
-     "Nachrichten überwiegend positiv (2:0)"
-    ],
-    "news_pos": 2,
-    "news_neg": 0
-   },
-   "roh": 7.61,
-   "news": [
-    {
-     "wert": 1.0,
-     "titel": "European Stock Indexes Rise as Tech Rally Extends - The Wall Street Journal",
-     "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-     "wert": 1.0,
-     "titel": "Europe’s Faltering Defense Stocks Rally Needs a New Year Spark - Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYncxZ2ZmbENqZXJ6QzRYQzl2SUFERGtQQ0RuLTdJbTZ3c2stOHNrOGZRNHVhaUxTbVp1dVRlTTJ6VEItQXN6MDdNRndOa0VXWUJkRTFNY0hwUGh1bFMtODNDZDBtYnNFTUtNeDl1X2dwNF9SZFE4S1B2N1FRT0pkYmhHT0ZMc0Z6ZmRsU1QtYlFRWVBYanZLWDRlNy02MHJyRTdwU01uSnotSE1veHhZMWxHYw?oc=5"
-    }
-   ]
-  },
-  {
    "ticker": "RCAT",
    "name": "Red Cat Holdings",
    "signal": "GRAU",
    "text": "Halten",
-   "score": -7.04,
+   "score": -7.1,
    "kurs": 1.93,
    "tag": -0.0766,
    "waehrung": "$",
@@ -1084,7 +1087,7 @@
    "name": "Riot Platforms",
    "signal": "GRAU",
    "text": "Halten",
-   "score": -16.22,
+   "score": -14.84,
    "kurs": 16.17,
    "tag": -0.0182,
    "waehrung": "$",
@@ -1165,7 +1168,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Firmen-News: 3 Meldungen, neutral",
+       "text": "Firmen-News: 4 Meldungen, neutral",
        "punkte": 0.0
       }
      ]
@@ -1217,7 +1220,7 @@
     "themen": [
      {
       "name": "Produkte & Technik",
-      "n": 2,
+      "n": 3,
       "wert": 0.0,
       "titel": "Bitcoin unter Druck: Droht ein globaler Absturz? - FAZ",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOG8yS3g1Q3h3ckVZVWlhNnRtNk14UDlWTlc5V2NnakdOVS1nZkNvdUJxZ2JnNjhBVVp0YjZOeFJka21WZnRJbzNUaHpENmtrYVVPX1lLTHBjOEtYYWxZLVB4TTQ1NnhFVnNseWtPcnFLeXF3WkR6VWZOT29WbGktcFlneHdQdGhhLW8zOURlcmNraExwckhDRlJQQTJhNWN3NUVmb1FwdHdpVHptUnpROWJhSzE5QW10TVRWYQ?oc=5"
@@ -1250,7 +1253,7 @@
    "name": "Intel",
    "signal": "ROT",
    "text": "Verkaufen",
-   "score": -22.66,
+   "score": -22.78,
    "kurs": 51.86,
    "tag": -0.0511,
    "waehrung": "$",
@@ -1335,7 +1338,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Firmen-News: 5 Meldungen, neutral",
+       "text": "Firmen-News: 2 Meldungen, neutral",
        "punkte": 0.0
       }
      ]
@@ -1391,20 +1394,6 @@
       "wert": 0.0,
       "titel": "BC-Most Active Stocks - Associated Press",
       "link": "https://finance.yahoo.com/news/bc-most-active-stocks-153016883.html"
-     },
-     {
-      "name": "Recht & Behörden",
-      "n": 2,
-      "wert": 0.0,
-      "titel": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2NlbE5VQ3hPVU1kdFYzQU81cGZvaWVYNUNBUFZRNF9GNFVTaXVsWHdrTk5QcUpjS3hpYW5sOHpCTDYxZXVsTHFINHhFX1BqNXhyeXFOX2x4QW5nbnQzbGpKWkRWQ3Q4aTNiRldtekNxY29BTE1BWkRhNU9OcWZtYUxmMmE1a182elI2QjhOZkFUM3FGS2R0bVdjSdIBoAFBVV95cUxPSHNKRUNxdVBJRHJTVnZaR0xNNHJxSkJxelRHbWEyY0tUMjFwdmgtS3BEdF9aaWhpMjJDakoyZmRvenhqQ09hekdvckZTV0ZQOWxzWHp6TXlxZzhIbWc1NU1WUGh6Z1N1NjdtNENIUmx5WUtsa1AzOUJvUXZ6aGNwUTRqaGlFaW9PZHFCbWJzal81bEdoejE0QTh4ckUyci1J?oc=5"
-     },
-     {
-      "name": "Sonstiges",
-      "n": 1,
-      "wert": 0.0,
-      "titel": "Watch Odd Lots: The US Government Got 10% of Intel. Is Nvidia Next? - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0hLUDdPVTlvR3VYT0RoTlliRXVDLU1GWnhLRlNuNUlzMm1lVnZzd2VxNl96eEZuc3J1cXFIeWlvaVhrSWx4dURxMFBFSHNVdnF3UDZaeG9JeHd0T2k4dVYyaHo5VjJiSUNGelR4UEIza0g4QUpBTUUzZ0ZlZUpfTjJYZjBmeUJ5ZzFOZFlaSEJRT0ZhcFRjNEtOLVVrYS1KckZxUGxBeEI5VHVY?oc=5"
      }
     ],
     "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: -6.8%), aus den News kommt kein klarer Impuls.",
