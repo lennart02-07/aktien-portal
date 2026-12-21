@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-18T21:21:28+00:00",
+ "stand": "2026-12-21T06:31:31+00:00",
  "welt": {
   "score": 0.0,
   "gruende": [
-   "Welt-News: 1 positive / 1 negative Meldungen"
+   "Welt-News: 2 positive / 2 negative Meldungen"
   ]
  },
  "aktien": [
@@ -12,7 +12,7 @@
    "name": "Carvana",
    "signal": "GRÜN",
    "text": "Kaufen",
-   "score": 34.33,
+   "score": 34.53,
    "kurs": 79.66,
    "tag": 0.0296,
    "waehrung": "$",
@@ -48,11 +48,11 @@
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 2.34,
+     "punkte": 2.38,
      "gruende": [
       {
        "text": "KGV 37 (teuer)",
-       "punkte": -4.06
+       "punkte": -4.02
       },
       {
        "text": "PEG 0.3 (Preis fürs Wachstum)",
@@ -101,7 +101,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Firmen-News: 4 Meldungen, neutral",
+       "text": "Firmen-News: 2 Meldungen, neutral",
        "punkte": 0.0
       }
      ]
@@ -142,7 +142,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
+       "text": "Welt-News: 2 positive / 2 negative Meldungen",
        "punkte": 0.0
       }
      ]
@@ -160,10 +160,10 @@
      },
      {
       "name": "Sonstiges",
-      "n": 3,
+      "n": 1,
       "wert": 0.0,
-      "titel": "Why the largest used car auction in the U.S. isn't worried about Carvana - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlBKMFp1ZldQOWxSVjh3eWdENEZEejdjczh1NkhJMGRWZVZNc2pDdXlYS0lWMXBLN2hIUGFYMEl3MTJEajVqMm1GSVhmZUEyWWxILTFiakxaTmN4T1pRVVhFYlhMZ0pMN0VLMTJUTE9CdnRDcHFkRWh30gF_QVVfeXFMTlRiRXhqUnNDNWV2RldBS3F2WnkwejJmRi1kQXR5bzBzRGxnNGt6V3ZLZHE4LWFxRWpSNDlyYVd1Y09pZEowdF9haGhRRDF2Sml1WTVrTlFJYlNQVGF4WFpkRGJ2dVo2S1k4RjZjTldlU1ZxbUtqUFJrd19xZDhIUQ?oc=5"
+      "titel": "Carvana to Buy Yellow’s Chicago-Area Terminal for $17 Million - Bloomberg Law News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFY2U2N3M2xiUTNYbXBIZHNLb3lhQjV1bWxTZzViLXZqOHJTWlI1dkVhN0hoME1QakM4LWtYcTJ5dVdYcHlCaUlCS2J6QU5YZEdBUXhIZVhRbWxSTmFPc0o4NzFqS2R4bUUzZDhDa1V6a1NCbUlUX3dRenN3djU2ZGlkYWsxaEpxcWxvTG9xcDFMdVcxZzI4am5mTEZqOHdCeUNuWUR1Zw?oc=5"
      }
     ],
     "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +2.2%), aus den News kommt kein klarer Impuls.",
@@ -174,12 +174,12 @@
      "Kurs über der 50-Tage-Linie",
      "langfristiger Aufwärtstrend",
      "Kurs 1 Monat +11%",
-     "Ampel-Score steigt (+25 → +34)"
+     "Ampel-Score steigt (+25 → +35)"
     ],
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": 34.83,
+   "roh": 34.87,
    "news": []
   },
   {
@@ -187,7 +187,7 @@
    "name": "Allianz",
    "signal": "GRÜN",
    "text": "Kaufen",
-   "score": 25.62,
+   "score": 27.24,
    "kurs": 463.1,
    "tag": 0.02,
    "waehrung": "€",
@@ -223,7 +223,7 @@
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 1.89,
+     "punkte": 1.88,
      "gruende": [
       {
        "text": "KGV 14 (günstig)",
@@ -231,11 +231,11 @@
       },
       {
        "text": "PEG 1.9 (Preis fürs Wachstum)",
-       "punkte": -1.69
+       "punkte": -1.78
       },
       {
-       "text": "Analysten-Kursziel -1% zum Kurs",
-       "punkte": -0.13
+       "text": "Analysten-Kursziel -0% zum Kurs",
+       "punkte": -0.05
       }
      ]
     },
@@ -268,7 +268,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Firmen-News: 3 Meldungen, neutral",
+       "text": "Firmen-News: 1 Meldungen, neutral",
        "punkte": 0.0
       }
      ]
@@ -309,7 +309,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
+       "text": "Welt-News: 2 positive / 2 negative Meldungen",
        "punkte": 0.0
       }
      ]
@@ -319,15 +319,8 @@
    "lage": {
     "themen": [
      {
-      "name": "Produkte & Technik",
-      "n": 1,
-      "wert": 0.0,
-      "titel": "Allianz's Mohamed El-Erian weighs in on AI's risks to the market: 'We have no circuit breakers' - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhpdHlFRTBqU3M5akcwclRqRXhydGhndTQxYmhVMDd1VVhVQWptMkhERHJQNGpPT1pYcTI2UXNFNHUyRmFHZ0o0UFZtN0w3MVRWUVNjZ3ZlYmZOSXZpN3JRU2o5X3dMRy0ySElSYmYzc0s1NlBibmMxTzhvZnNsX3lVeDBYV1VjeHRCZm4zUnk0REFfR1A0U1dBR2ZaNGFrME5jRnNSa2J1V1dEWGYyZlVIbXpUMjAyUG15V21RTG5WRkdLSEwtaGJZTW5ldw?oc=5"
-     },
-     {
       "name": "Sonstiges",
-      "n": 2,
+      "n": 1,
       "wert": 0.0,
       "titel": "Financial Services Roundup: Market Talk - The Wall Street Journal",
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?siteid=yhoof2&yptr=yahoo"
@@ -344,7 +337,7 @@
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": 29.7,
+   "roh": 29.69,
    "news": []
   },
   {
@@ -352,7 +345,7 @@
    "name": "Nvidia",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 15.3,
+   "score": 14.76,
    "kurs": 141.22,
    "tag": 0.025,
    "waehrung": "$",
@@ -441,7 +434,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Firmen-News: 9 Meldungen, neutral",
+       "text": "Firmen-News: 1 positive / 1 negative Meldungen",
        "punkte": 0.0
       }
      ]
@@ -482,7 +475,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
+       "text": "Welt-News: 2 positive / 2 negative Meldungen",
        "punkte": 0.0
       }
      ]
@@ -491,69 +484,62 @@
    "warnungen": [
     {
      "kat": "Skandal/Klage",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzJWVVpOU3dDYXpScmtzMzVoSENEdVJ3b1Z2VXZDUmk5Y1FHZG92TnFRSFN3UHl0bWpPaUtEWERtZWV0cjlXOThhU1FRMU1JbXpOWHc4aHNkRjJQbjA4SGtud2JUMEJmT09GeDBjaDJva2xCY2NPdzY4bFZPSTZGbVVUTXl1a19x?oc=5",
-     "stufe": "mittel",
-     "titel": "Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals - Bloomberg.com",
-     "zeit": "2026-12-16T11:37:36.588240+00:00"
-    },
-    {
-     "kat": "Spionage/Strafverfahren",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
-     "stufe": "hoch",
-     "titel": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted - AP News",
-     "zeit": "2026-12-17T15:07:39.979767+00:00"
-    },
-    {
-     "kat": "Ermittlung/Behörden",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-     "stufe": "mittel",
-     "titel": "Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters",
-     "zeit": "2026-12-17T18:07:34.407283+00:00"
-    },
-    {
-     "kat": "Skandal/Klage",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
      "stufe": "mittel",
      "titel": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal - Reuters",
      "zeit": "2026-12-18T11:37:41.961194+00:00"
+    },
+    {
+     "kat": "Ermittlung/Behörden",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+     "stufe": "mittel",
+     "titel": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - AP News",
+     "zeit": "2026-12-21T06:07:45.625013+00:00"
+    },
+    {
+     "kat": "Skandal/Klage",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+     "stufe": "mittel",
+     "titel": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
+     "zeit": "2026-12-21T06:07:45.625154+00:00"
     }
    ],
    "lage": {
     "themen": [
      {
       "name": "Produkte & Technik",
-      "n": 4,
-      "wert": 0.0,
-      "titel": "Nvidia will KI-Chips nur noch vermieten: Was das für Europa bedeutet - FAZ",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObDJVN04ycGtBdDZ1MWtzTWVKUjlfRjdfQWpDajUxbjQxVXRVN2FrZjd6YnRkdTBzVEtiNE5rSW9ZNmtiV21fM2w5R0lTWndGaG1mbHdNOGhmX0JQcC1vSV9MLVpJcUpheGZmekswNVJnZE5SM3VTTHlCaHhLdjV3UWg3MWgyVnNPVU1NU2NLdlBJM0JCRlQxSWhpQlZ1SDFQenVOaWMzR3pCNkx3Z0tlbGhBVWRpY3FzckxmQ1p1UC0tbG9VemYxR2FGakloeDNHU1ktVC1hYWpVQjVQZW5RdjBINjJCVU01UmRGMnFESQ?oc=5"
+      "n": 10,
+      "wert": 1.0,
+      "titel": "Chip stocks rally ahead of Lutnick's Nvidia grilling - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmxjQWNDazBJSEhvVVRXbTBueHM2WVV5b2M4V0lubzcxTUFJc010b0VMbTZ4c0tpQTFHNWctd2NwRWxaQm9SejhZTl9MZlgwV0dkYWxuZndMb2M4Vzg4MDlPdW9udnpCUEY3dmJ0VVRKTUNFeUVGTC13OV8xVXM5dnc4RS1seDjSAYwBQVVfeXFMTXdNNDU5MTJLTWZYX19RTGMxek5RVmlKM1JJQUlWQWtnc2I2NXdlVVE2SE9DMnZlRDJ5QXludkhiaUQxR0xVOWw5dzJCQTBOSzVkcFJKQ19aVlBxMEluRjRvREktUXdMdHlnOXM0cXlXUktOUmtwYzhaTHh5N3c1ZGo2d005bjktR2VHZE4?oc=5"
+     },
+     {
+      "name": "Kursbewegung",
+      "n": 2,
+      "wert": -1.0,
+      "titel": "Shares climb in Asia, traders wary on Nvidia, inflation - Reuters",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html"
      },
      {
       "name": "Recht & Behörden",
-      "n": 2,
+      "n": 4,
       "wert": 0.0,
       "titel": "US-Handelsminister Howard Lutnick verteidigt sich vor dem Senat im Nvidia-Chip-Skandal - FAZ",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTS1SdGlKU0k5bXBROUJ5UENmWkpFbjhWNVNqcnZ3dzVWSUtXVzRfbUF5TFJoUXFIT2dlYlZkNlF2UXhQUlJWNFVuMy1qalp3ZHRUaHFCblg1SGNpODBZaTgyTWlTT2NweHozU3NsZkJ5NXZZelJjZFEtRi1OYjdjdEhTT1ZTenhpWVZzY3RVenpvTExReEhsUmZMUVQ5bU9heFVnVFo5RW5COVVtalN4bDVIU2h0WVFINHl3VFNJaE04bDhzNjROUF83bGhPWVM0c3VBSW1ZcTlQTWY0WXBXLUJ2VDRkVHRvNVE1Vw?oc=5"
      },
      {
       "name": "Zahlen & Prognose",
-      "n": 1,
+      "n": 2,
       "wert": 0.0,
-      "titel": "Baden-Württemberg: Microchips statt Brillengläser: Warum Zeiss vom KI-Boom profitiert - tagesschau.de",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa0Qxa0d5WG53SkNzRUttNUNUZklIendsNEE5ZVJ4Q0JUUGFxRnhZUzdxenJQeTk3Skc0TkY0aFI5ZzZZSFZoRG9CSzFqZkJUaWROWlFHYUxDOTdyeGJUTGwyRnBnYndwcUhxdkRNa3laNW9YZWNGUjVTVEFPLVlQcnRNZTQwVVE0bTFCMm4waUJtVDVZaDktNDZKWU5VSnJiSFlwWU9VVTNMa2ZLX0hPVXNhRnFrQmlVUXlaSmREOWg2cGJtdDk1bnVhNVIwNENKY3JzcWcxYw?oc=5"
-     },
-     {
-      "name": "Kursbewegung",
-      "n": 1,
-      "wert": 0.0,
-      "titel": "Huawei greift Nvidias China-Geschäft an - Börsen-Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEhQNi1pQlplRUxGX3hkeTZFdEdGLTM0d1ZfVDJOUzZaYXp2S3YydzhnUWVZS2k3TmhhbVZTbWt4OGxZNlczc0NMSnBZTG5aQmVCMTdOSTB1dG1pYzlONW5sd0hWZzVEUFRURU42Uk9hQlBfOFRFcFgxNjc4VU1sMGoxNW1zSDZzZjJ5Yk41MS1DWWd2cng0?oc=5"
+      "titel": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1FIeHk2UlRuaUh1QjR5SXFxQnlaNGJGT3lYdDlmVW5wMFVDYmM1YXF5QmlxdWp3bG1qbUVBY000RURCVkI0TDdXems3Q1BPUWZIVHdhNUNFTUVVX0tDeVZNbFYxWFJfYnRlM1pxQUt2dTFKUl9aZmN2M2tmTy1lc0xHdUt2NEtUMW5Ya29JZWI3OEZlajJDSGtwV0U0MUU?oc=5"
      },
      {
       "name": "Sonstiges",
-      "n": 1,
+      "n": 7,
       "wert": 0.0,
-      "titel": "Der MSCI World hat den Nvidia-Stresstest bestanden - FAZ",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPXzdpZlNUVldheWd5SGRpRndDU3FIMjNrdGFQbk5veGJlejFtZWs2cTJfLW80M3BvdmhjZG84bkVCYmEzbm5KZ0lqeUdaTTB4b0RXRklZMmJFMTcxSmN3QnR1Rnh4Z1lvamJYb2lQb0N0UEVkcU55QzREMTFnV01MLUNmcTNjQVhhdlNEMW9vR1Y3ZFBDcEVDSDY2SDVPVlUz?oc=5"
+      "titel": "Morning Bid: Nvidia aims for sleeper hit of the holidays - Reuters",
+      "link": "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html"
      }
     ],
     "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +10.7%), aus den News kommt kein klarer Impuls.",
@@ -565,18 +551,29 @@
      "langfristiger Abwärtstrend",
      "Kurs 1 Monat -6%"
     ],
-    "news_pos": 0,
-    "news_neg": 0
+    "news_pos": 1,
+    "news_neg": 1
    },
    "roh": 13.96,
-   "news": []
+   "news": [
+    {
+     "wert": -1.0,
+     "titel": "Shares climb in Asia, traders wary on Nvidia, inflation - Reuters",
+     "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html"
+    },
+    {
+     "wert": 1.0,
+     "titel": "Chip stocks rally ahead of Lutnick's Nvidia grilling - CNBC",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmxjQWNDazBJSEhvVVRXbTBueHM2WVV5b2M4V0lubzcxTUFJc010b0VMbTZ4c0tpQTFHNWctd2NwRWxaQm9SejhZTl9MZlgwV0dkYWxuZndMb2M4Vzg4MDlPdW9udnpCUEY3dmJ0VVRKTUNFeUVGTC13OV8xVXM5dnc4RS1seDjSAYwBQVVfeXFMTXdNNDU5MTJLTWZYX19RTGMxek5RVmlKM1JJQUlWQWtnc2I2NXdlVVE2SE9DMnZlRDJ5QXludkhiaUQxR0xVOWw5dzJCQTBOSzVkcFJKQ19aVlBxMEluRjRvREktUXdMdHlnOXM0cXlXUktOUmtwYzhaTHh5N3c1ZGo2d005bjktR2VHZE4?oc=5"
+    }
+   ]
   },
   {
    "ticker": "RHM.DE",
    "name": "Rheinmetall",
    "signal": "GRAU",
    "text": "Halten",
-   "score": 3.38,
+   "score": 3.16,
    "kurs": 776.4,
    "tag": -0.0138,
    "waehrung": "€",
@@ -612,15 +609,15 @@
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 11.8,
+     "punkte": 11.85,
      "gruende": [
       {
        "text": "KGV 17 (fair)",
        "punkte": 2.74
       },
       {
-       "text": "PEG 1.0 (Preis fürs Wachstum)",
-       "punkte": 2.4
+       "text": "PEG 0.9 (Preis fürs Wachstum)",
+       "punkte": 2.44
       },
       {
        "text": "Analysten-Kursziel +48% zum Kurs",
@@ -706,7 +703,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
+       "text": "Welt-News: 2 positive / 2 negative Meldungen",
        "punkte": 0.0
       }
      ]
@@ -717,21 +714,21 @@
     "themen": [
      {
       "name": "Kursbewegung",
-      "n": 3,
+      "n": 4,
       "wert": 1.0,
       "titel": "European Stock Indexes Rise as Tech Rally Extends - The Wall Street Journal",
       "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo"
      },
      {
       "name": "Aufträge & Deals",
-      "n": 3,
+      "n": 1,
       "wert": 0.0,
       "titel": "Arms Maker Rheinmetall Slashes Midterm Forecasts After Order Setbacks - The Wall Street Journal",
       "link": "https://www.wsj.com/business/earnings/arms-maker-rheinmetall-slashes-midterm-forecasts-after-order-setbacks-6f24dfad?siteid=yhoof2&yptr=yahoo"
      },
      {
       "name": "Sonstiges",
-      "n": 9,
+      "n": 8,
       "wert": -1.0,
       "titel": "JPMorgan warnt vor ‘größter geopolitischer Schwäche’ Europas - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRDNuUW9fX2N3TEtzOEZFaW1GU0EwUjNqYzNlZXJLTGN3bGRLc0tOQ241elRlUzFCT3FBS1VuVC02U0FRbWxiRFJLVkVrelpzX3pZN2sxTE1DaHhlSWtYM2pzREh2blcyQ3J5VkV3cl9wV3JMMnlWQXVaUWN4dW9sWlI4SENnT2R4UTR5SmhRblpTc1FFWEdaSFc2bEU4TTZGd2NiSkZfQ0EzaU9MbWc?oc=5"
@@ -749,7 +746,7 @@
     "news_pos": 1,
     "news_neg": 1
    },
-   "roh": 2.76,
+   "roh": 2.8,
    "news": [
     {
      "wert": 1.0,
@@ -768,7 +765,7 @@
    "name": "Take-Two Interactive",
    "signal": "GRAU",
    "text": "Halten",
-   "score": -1.49,
+   "score": -2.16,
    "kurs": 210.01,
    "tag": 0.022,
    "waehrung": "$",
@@ -804,11 +801,11 @@
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 12.44,
+     "punkte": 12.41,
      "gruende": [
       {
        "text": "KGV 20 (fair)",
-       "punkte": 2.44
+       "punkte": 2.41
       },
       {
        "text": "Analysten-Kursziel +38% zum Kurs",
@@ -890,7 +887,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
+       "text": "Welt-News: 2 positive / 2 negative Meldungen",
        "punkte": 0.0
       }
      ]
@@ -908,17 +905,10 @@
      },
      {
       "name": "Produkte & Technik",
-      "n": 1,
+      "n": 2,
       "wert": 0.0,
-      "titel": "Der Saudische Staatsfonds will EA und Savvy Games vereinen - FAZ",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQmYxWDB4b3pCc3RreGotX0ZRV0lpTmU5R0Q5dmJMNEJBRW12aWoxWC1SYkxGdHM3ZEt0QjQ0U24yak5FSmQyWUs2SGdWOXJBb3hQU0Z1cmpfLTJLUVJfTm9laUN0VVlScmgzQ1BmR1BDUUtiNnJBZGVKUlNzVF9hTUNPandwQ2xzR1NMNENPZ2MyVWdwcERuMWkteEFRSDFtUE8wOE10VklaWUkwY3FoTnh5cXprWkFwbE55WnRhbWlySkVkTlo4VWRvQWxfeml0bzR2R0E3bzJQZw?oc=5"
-     },
-     {
-      "name": "Sonstiges",
-      "n": 1,
-      "wert": 0.0,
-      "titel": "‘Grand Theft Auto VI’ Is Killing It in the U.K. - The Wall Street Journal",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/-grand-theft-auto-vi-is-killing-it-in-the-u-k--DvYMpC6UO6WifiIJwPDJ?siteid=yhoof2&yptr=yahoo"
+      "titel": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mWm9Db1VrSVdIdVRubmxEbEg2SWR3WGVlMEZ1WXg3N3BWNTdsNWx4YnRTZlNWYzFJOVhMY3R3dWNneGM5RnRzMGdBSWpZV1hOTERVanRkNjdQMTM5OXhoRzh4akU1QdIBa0FVX3lxTFBacFpJdnlrSXZzM2hzZHlvdjdOdFFnQ1YwQTRTMm1pWVFJM2FEWjVsdjlLVjNWWU1uOFU5TWlWUWJmcGlwVDg5SUdPM0E1dEwweENVUFl5RDFsRWRXN0ktWGVZZ2NBYVlRVkNR?oc=5"
      }
     ],
     "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: -9.5%), aus den News kommt kein klarer Impuls.",
@@ -928,12 +918,12 @@
     "gruende": [
      "Kurs unter der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
-     "Ampel-Score sinkt (+12 → -1)"
+     "Ampel-Score sinkt (+12 → -2)"
     ],
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": -3.13,
+   "roh": -3.16,
    "news": []
   },
   {
@@ -941,7 +931,7 @@
    "name": "Riot Platforms",
    "signal": "GRAU",
    "text": "Halten",
-   "score": -4.76,
+   "score": -3.5,
    "kurs": 18.39,
    "tag": 0.0497,
    "waehrung": "$",
@@ -1063,7 +1053,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
+       "text": "Welt-News: 2 positive / 2 negative Meldungen",
        "punkte": 0.0
       }
      ]
@@ -1087,7 +1077,7 @@
     "gruende": [
      "Kurs über der 50-Tage-Linie",
      "langfristiger Abwärtstrend",
-     "Ampel-Score steigt (-16 → -5)",
+     "Ampel-Score steigt (-16 → -3)",
      "Nachrichten überwiegend negativ (0:1)"
     ],
     "news_pos": 0,
@@ -1107,7 +1097,7 @@
    "name": "Red Cat Holdings",
    "signal": "GRAU",
    "text": "Halten",
-   "score": -4.97,
+   "score": -4.73,
    "kurs": 2.51,
    "tag": 0.1106,
    "waehrung": "$",
@@ -1225,7 +1215,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
+       "text": "Welt-News: 2 positive / 2 negative Meldungen",
        "punkte": 0.0
       }
      ]
@@ -1254,7 +1244,7 @@
    "name": "Intel",
    "signal": "ROT",
    "text": "Verkaufen",
-   "score": -22.26,
+   "score": -22.31,
    "kurs": 58.8,
    "tag": 0.0036,
    "waehrung": "$",
@@ -1290,14 +1280,14 @@
     {
      "key": "bewertung",
      "name": "Bewertung",
-     "punkte": 6.09,
+     "punkte": 6.11,
      "gruende": [
       {
        "text": "KGV 33 (fair)",
-       "punkte": -3.91
+       "punkte": -3.89
       },
       {
-       "text": "Analysten-Kursziel +49% zum Kurs",
+       "text": "Analysten-Kursziel +48% zum Kurs",
        "punkte": 10.0
       }
      ]
@@ -1339,7 +1329,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Firmen-News: 2 Meldungen, neutral",
+       "text": "Firmen-News: 3 Meldungen, neutral",
        "punkte": 0.0
       }
      ]
@@ -1380,7 +1370,7 @@
      "punkte": 0.0,
      "gruende": [
       {
-       "text": "Welt-News: 1 positive / 1 negative Meldungen",
+       "text": "Welt-News: 2 positive / 2 negative Meldungen",
        "punkte": 0.0
       }
      ]
@@ -1390,18 +1380,25 @@
    "lage": {
     "themen": [
      {
-      "name": "Analysten & Kursziele",
-      "n": 1,
-      "wert": 0.0,
-      "titel": "Intel Corp. stock underperforms Monday when compared to competitors - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOEx6ME5YY09VYmFObXRBdGNNeWFxUjdhSG5jYldmTFFJcEtqa3lFYzE3TEQ4OGF2QnAtMldSaVRCREphRU9rNTh4MWpMdzB4UUVmdEFoTDk0SF9yajF2aXZYNjZnZF9id05OMFc4OGRWVFBQRjhFdVRvdklNalVtTDA3b000dk9yN3NKTU10V1ZoV25xMkt6X28yMkgtQUhEMTVqMVFTNzhCVnVXUWpfYmtNWXFXQTR5X3RIdS1EM3dhSzQt?oc=5"
-     },
-     {
       "name": "Zahlen & Prognose",
       "n": 1,
       "wert": 0.0,
-      "titel": "Halbleiter: Chiptechnologie sorgt für hohes Gewinnplus bei Optikkonzern Carl Zeiss - Handelsblatt",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVVp0ZzE0aHljQnlTcElKSEd4dDZ1dEY3ZE53V2duR1BPRThSaDltck90RWpkSG5vUUZfSVZmaWRLNEJCTk9kdl9TZy1ndkRZMXhua3RyZXBHM0tpX05Dd3U3Q0NGa3pNY2dRREJ4OG9lcHJGRGU3Snk4SUU1SUJEWTAwa1htRDFWOWJWcGFJR3p3ODBldzFkeTdEYnp5SnhYRVBlTFFVWFpPVnUwOGtnMm05QWkzZG5pRjJJbS1wckk4eV9kcjAxVEVvUzZkQXVoTFo2Q3dMZ3NuQjVRZFJiVnBBeWo3Zw?oc=5"
+      "titel": "Baden-Württemberg: Microchips statt Brillengläser: Warum Zeiss vom KI-Boom profitiert - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa0Qxa0d5WG53SkNzRUttNUNUZklIendsNEE5ZVJ4Q0JUUGFxRnhZUzdxenJQeTk3Skc0TkY0aFI5ZzZZSFZoRG9CSzFqZkJUaWROWlFHYUxDOTdyeGJUTGwyRnBnYndwcUhxdkRNa3laNW9YZWNGUjVTVEFPLVlQcnRNZTQwVVE0bTFCMm4waUJtVDVZaDktNDZKWU5VSnJiSFlwWU9VVTNMa2ZLX0hPVXNhRnFrQmlVUXlaSmREOWg2cGJtdDk1bnVhNVIwNENKY3JzcWcxYw?oc=5"
+     },
+     {
+      "name": "Produkte & Technik",
+      "n": 1,
+      "wert": 0.0,
+      "titel": "Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben - WirtschaftsWoche",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNblpOXzFjblJ1cU42Wm1fRlZKTUR6blRob1hkOWFXVldvSlBVUnhFR0hBaUZmdGdKUzZraW5lUmQwNVp6Q1Q1OEhTRVRmLVpab0JZSmlUNGV2aVdER0llc0ZRUE9YTllEZEhxSTQxVDNxZWQ5WXRDNTNIRERTTnZKZlZVcjV3OEdRNUVXbnE4N2RnTE9xRDBZRFAyS09zQmUwWFZ5a2NuLUlZVmdtYjM3SVQwdk5zNHJBelNJ?oc=5"
+     },
+     {
+      "name": "Sonstiges",
+      "n": 1,
+      "wert": 0.0,
+      "titel": "[PRNewswire] Cristiano Amon to Headline First CES Foundry Keynote - Yonhap News Agency",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1M2xmQkpPSlZFTVFsRmhWN0stZWw3b0ZSdk1rWTdlbzk0OHU0bG1RWHJnLVZzNEhleVN1dURsbTJHY1dqZHQ0MVpjb3I0YXU5Mk9LUlNGQ3pyLU5pY2RicGFHYkQwcG9rVGZGdHlUck8yRURLSDh6Y093WE56ZXc?oc=5"
      }
     ],
     "einordnung": "Gemischte oder ruhige Nachrichtenlage (Kurs 5 Tage: +7.6%), aus den News kommt kein klarer Impuls.",
@@ -1416,7 +1413,7 @@
     "news_pos": 0,
     "news_neg": 0
    },
-   "roh": -22.34,
+   "roh": -22.32,
    "news": []
   }
  ]
